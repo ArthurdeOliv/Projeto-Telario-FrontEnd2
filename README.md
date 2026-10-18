@@ -11,7 +11,7 @@
 - Aplicação web tradicional
 
 ## Descrição da aplicação
-- O Telário é uma biblioteca/catálogo pessoal de filmes e séries. O usuário busca títulos no catálogo, adiciona à sua lista e acompanha cada um deles, podendo classificar como "Quero ver", "Assistindo" ou "Visto". Também é possível dar uma nota e escrever resenhas próprias sobre o que já assistiu. Além disso, a aplicação terá remoção de itens da lista, filtros por categoria, data de adição ou nota do usuário, uma página de detalhes com os dados do TMDB sobre o título e tema claro/escuro.
+- O Telário é uma biblioteca/catálogo pessoal de filmes e séries. O usuário busca títulos no catálogo, adiciona à sua lista e acompanha cada um deles, podendo classificar como "Quero ver", "Assistindo" ou "Visto". Também é possível dar uma nota e escrever resenhas próprias sobre o que já assistiu. Além disso, a aplicação terá funções de remoção de itens da lista, filtros por categoria, data de adição ou nota do usuário, uma página de detalhes com os dados do TMDB sobre o título e tema claro/escuro.
 Existe também uma área de perfil, mas ela é só um perfil local (nome e foto, por exemplo), guardado no próprio navegador. Não vai ter login, cadastro nem senha, porque autenticação de verdade está fora do escopo do projeto. Ademais, não vamos ter back-end, então tudo que o usuário cria fica salvo no localStorage do navegador, como a lista de títulos, o status de cada um, as notas, as resenhas, o tema (claro/escuro) e os dados do perfil local. Assim, quando a página é recarregada ou fechada e aberta de novo, os dados continuam lá, mas como fica salvo só naquele navegador, os dados não passam de um dispositivo para outro.
 
 ## API externa pretendida
