@@ -39,3 +39,31 @@ Pretendemos aplicar os requisitos técnicos da seguinte forma:
 - Responsividade: planejar a interface para se adaptar a diferentes tamanhos de tela, entre 320 px e 1920 px, funcionando bem tanto em dispositivos móveis quanto em computadores.
 
 Também teremos os scripts dev, build, test, lint e format no package.json, para iniciar o ambiente de desenvolvimento, gerar a versão de produção, executar os testes, verificar a qualidade do código e formatar os arquivos.
+
+## Estrutura do projeto
+```mermaid
+classDiagram
+direction TB
+    class App
+    class Home {
+        <<pagina>>
+    }
+    class Header {
+        + titulo: string
+    }
+    class Main
+    class Footer
+
+    App --> Home
+    Home *-- Header
+    Home *-- Main
+    Home *-- Footer
+```
+
+## Tecnologias utilizadas
+
+
+## Funcionalidades implementadas
+
+
+## Instruções para instalar, executar, testar e gerar a versão de produção
