@@ -53,6 +53,7 @@ direction TB
     class Filtro
     class ListaFilmesSeries
     class CardFilme
+    class CardSerie
     class Conta
     class Coluna
     class Avaliar
@@ -69,7 +70,8 @@ direction TB
     Principal *-- Filtro
     Principal *-- Pesquisa
     Principal *-- ListaFilmesSeries
-    ListaFilmes *-- CardFilme
+    ListaFilmesSeries *-- CardFilme
+    ListaFilmesSeries *-- CardSerie
     Conta *-- Coluna
     Coluna *-- ListaFilmes
     Avaliar *-- DetalhesFilme
