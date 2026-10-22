@@ -51,13 +51,14 @@ direction TB
     class Footer
     class Principal
     class Filtro
-    class ListaFilmes
+    class ListaFilmesSeries
     class CardFilme
     class Conta
     class Coluna
     class Avaliar
     class DetalhesFilme
     class FormularioAvaliar
+    Class Pesquisa
 
     App --> Home
     Home *-- Header
@@ -66,7 +67,8 @@ direction TB
     Home --> Conta
     Home --> Avaliar
     Principal *-- Filtro
-    Principal *-- ListaFilmes
+    Principal *-- Pesquisa
+    Principal *-- ListaFilmesSeries
     ListaFilmes *-- CardFilme
     Conta *-- Coluna
     Coluna *-- ListaFilmes
