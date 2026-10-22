@@ -1,5 +1,5 @@
-import ListaFilmesSeries from "../../componentes/listaFilmesSeries"
-import type { FilmeSerie, Status } from "../../modelo"
+import ListaFilmesSeries from "../../componentes/ListaFilmes"
+import type { FilmeSerie, Status } from "../../modelo/interface"
 
 interface ColunaProps {
     tamanho?: number,

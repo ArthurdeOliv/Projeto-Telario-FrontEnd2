@@ -1,4 +1,4 @@
-import type { FilmeSerie } from "../../modelo"
+import type { FilmeSerie } from "../../modelo/interface"
 
 const ListaFilmesSeries = ({ lista }: { lista: FilmeSerie[] }) => {
 

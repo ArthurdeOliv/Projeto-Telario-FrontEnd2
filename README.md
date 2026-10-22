@@ -41,23 +41,37 @@ Pretendemos aplicar os requisitos técnicos da seguinte forma:
 Também teremos os scripts dev, build, test, lint e format no package.json, para iniciar o ambiente de desenvolvimento, gerar a versão de produção, executar os testes, verificar a qualidade do código e formatar os arquivos.
 
 ## Estrutura do projeto
+
 ```mermaid
 classDiagram
 direction TB
     class App
-    class Home {
-        <<pagina>>
-    }
-    class Header {
-        + titulo: string
-    }
-    class Main
+    class Home
+    class Header
     class Footer
+    class Principal
+    class Filtro
+    class ListaFilmes
+    class CardFilme
+    class Conta
+    class Coluna
+    class Avaliar
+    class DetalhesFilme
+    class FormularioAvaliar
 
     App --> Home
     Home *-- Header
-    Home *-- Main
     Home *-- Footer
+    Home --> Principal
+    Home --> Conta
+    Home --> Avaliar
+    Principal *-- Filtro
+    Principal *-- ListaFilmes
+    ListaFilmes *-- CardFilme
+    Conta *-- Coluna
+    Coluna *-- ListaFilmes
+    Avaliar *-- DetalhesFilme
+    Avaliar *-- FormularioAvaliar
 ```
 
 ## Tecnologias utilizadas
