@@ -19,4 +19,12 @@
 ## Nicolas Cardoso da Silva
 
 ### Commit de 20/10/2026
-- Commit inicial inicializando o projeto 
+- Commit inicial inicializando o projeto com o vite
+  
+### Commit de 21/10/2026
+- Criação do diretório modelo, incluindo os tipos FilmeSerie e Status para representar os filmes e séries e seus status.
+- Criação do componentes ListaFilmesSeries e para organizar os títulos.
+- Adição da página coluna para que as páginas sejam organizadas no futuro. 
+- Criação da estrutura inicial da página Principal e atualização da Home para utilizar as páginas Header, Principal e Footer.
+- Ajuste de diretório das páginas Header e footer.
+- Criação das páginas Conta e Biblioteca, porém sem nenhuma implementação.
