@@ -28,3 +28,9 @@
 - Criação da estrutura inicial da página Principal e atualização da Home para utilizar as páginas Header, Principal e Footer.
 - Ajuste de diretório das páginas Header e footer.
 - Criação das páginas Conta e Biblioteca, porém sem nenhuma implementação.
+
+## Commit de 22/10/2026
+- Separação dos tipos Filme e Serie no modelo, incluindo a quantidade de episódios para séries.
+- Criação dos componentes ListaFilmes e ListaSeries com exportações nomeadas para uso independente.
+- Inclusão da pasta pesquisa para estrutura do projeto.
+- Importação do bootstrap para estilização.
