@@ -1,25 +1,35 @@
 import type { Filme, Serie } from "../../modelo/interface"
+import CardFilme from "./CardFilme"
+import CardSerie from "./CardSerie"
 
-const ListaFilmes = ({ lista }: { lista: Filme[] }) => {
+const ListaFilmes = ({ titulo, lista }: { titulo: string, lista: Filme[] }) => {
 
     return (
-        <ul>
-            {lista.map(filmeSerie => (
-                <li key={filmeSerie.id}>{filmeSerie.titulo}</li>
-            ))}
-        </ul>
+        <>
+            <p>{titulo}</p>
+            <ul>
+                {lista.map(filmeSerie => (
+                    <li key={filmeSerie.id}>{filmeSerie.titulo}</li>
+                ))}
+            </ul>
+            <CardFilme />
+        </>
     )
 }
 
 
-const ListaSeries = ({ lista }: { lista: Serie[] }) => {
+const ListaSeries = ({ titulo, lista }: { titulo: string, lista: Serie[] }) => {
 
     return (
-        <ul>
-            {lista.map(filmeSerie => (
-                <li key={filmeSerie.id}>{filmeSerie.titulo}</li>
-            ))}
-        </ul>
+        <>
+            <p>{titulo}</p>
+            <ul>
+                {lista.map(filmeSerie => (
+                    <li key={filmeSerie.id}>{filmeSerie.titulo}</li>
+                ))}
+            </ul>
+            <CardSerie />
+        </>
     )
 }
 

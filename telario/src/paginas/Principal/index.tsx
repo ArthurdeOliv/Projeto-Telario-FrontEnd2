@@ -1,27 +1,36 @@
-import type { FilmeSerie } from "../../modelo/interface"
+import type { Filme, Serie } from "../../modelo/interface"
 import Coluna from "../Coluna"
+import Pesquisa from "../../componentes/Pesquisa"
+import Filtro from "../../componentes/Filtro"
 
 const Principal = () => {
 
-    const filmesSeries: FilmeSerie[] = [
+    const filmes: Filme[] = [
         {
             id: 1,
             titulo: "Exemplo de filme",
             status: "Quero assistir"
-        },
+        }
+    ]
+
+    const series: Serie[] = [
         {
             id: 2,
             titulo: "Exemplo de série",
-            status: "Quero assistir"
+            status: "Quero assistir",
+            episodios: 10
         }
     ]
 
     return (
         <main className="h-100">
+            <p>Principal</p>
+            <Pesquisa />
+            <Filtro />
             <div className="row">
-                <Coluna tamanho={4} titulo="Quero assistir" filmesSeries={filmesSeries} />
-                <Coluna tamanho={4} titulo="Assistindo" filmesSeries={filmesSeries} />
-                <Coluna tamanho={4} titulo="Visto" filmesSeries={filmesSeries} />
+                <Coluna tamanho={4} titulo="Quero assistir" filmes={filmes} series={series} />
+                <Coluna tamanho={4} titulo="Assistindo" filmes={filmes} series={series} />
+                <Coluna tamanho={4} titulo="Visto" filmes={filmes} series={series} />
             </div>
         </main>
     )

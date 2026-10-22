@@ -16,6 +16,11 @@
 - Adição do .env.example, para indicar qual configuração o projeto precisa sem versionar a chave real da API. Quem clonar o repositório deverá seguir esse exemplo, criando um .env onde será colocada a chave da API
 - Atualização do diagrama UML no README com a estrutura das três telas definidas até o momento
 
+### Commit de 22/10/2026
+- Implementacao basica nas paginas e componentes vazios para uuma vizualizacao inicial
+- Atualização do diagrama UML no README
+
+
 ## Nicolas Cardoso da Silva
 
 ### Commit de 20/10/2026
@@ -29,7 +34,7 @@
 - Ajuste de diretório das páginas Header e footer.
 - Criação das páginas Conta e Biblioteca, porém sem nenhuma implementação.
 
-## Commit de 22/10/2026
+### Commit de 22/10/2026
 - Separação dos tipos Filme e Serie no modelo, incluindo a quantidade de episódios para séries.
 - Criação dos componentes ListaFilmes e ListaSeries com exportações nomeadas para uso independente.
 - Inclusão da pasta pesquisa para estrutura do projeto.

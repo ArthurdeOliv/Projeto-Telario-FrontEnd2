@@ -1,20 +1,23 @@
-import ListaFilmesSeries from "../../componentes/ListaFilmes"
-import type { FilmeSerie, Status } from "../../modelo/interface"
+import { ListaFilmes, ListaSeries } from "../../componentes/listaFilmesSeries"
+import type { Filme, Serie, Status } from "../../modelo/interface"
 
 interface ColunaProps {
     tamanho?: number,
     titulo: Status,
-    filmesSeries: FilmeSerie[]
+    filmes: Filme[],
+    series: Serie[]
 }
 
-const Coluna = ({ tamanho, titulo, filmesSeries }: ColunaProps) => {
+const Coluna = ({ tamanho, titulo, filmes, series }: ColunaProps) => {
 
-    const listaFilmesSeries = filmesSeries.filter(filmeSerie => filmeSerie.status === titulo)
+    const listaFilmes = filmes.filter(filme => filme.status === titulo)
+    const listaSeries = series.filter(serie => serie.status === titulo)
 
     return (
         <div className={`col${tamanho ? `-${tamanho}` : ''}`}>
             <h2>{titulo}</h2>
-            <ListaFilmesSeries lista={listaFilmesSeries} />
+            <ListaFilmes titulo="ListaFilmes" lista={listaFilmes} />
+            <ListaSeries titulo="ListaSeries" lista={listaSeries} />
         </div>
     )
 }

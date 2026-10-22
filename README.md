@@ -41,7 +41,6 @@ Pretendemos aplicar os requisitos técnicos da seguinte forma:
 Também teremos os scripts dev, build, test, lint e format no package.json, para iniciar o ambiente de desenvolvimento, gerar a versão de produção, executar os testes, verificar a qualidade do código e formatar os arquivos.
 
 ## Estrutura do projeto
-
 ```mermaid
 classDiagram
 direction TB
@@ -50,36 +49,45 @@ direction TB
     class Header
     class Footer
     class Principal
+    class Pesquisa
     class Filtro
-    class ListaFilmesSeries
+    class Coluna
+    class ListaFilmes
+    class ListaSeries
     class CardFilme
     class CardSerie
     class Conta
-    class Coluna
     class Avaliar
     class DetalhesFilme
     class FormularioAvaliar
-    Class Pesquisa
 
     App --> Home
     Home *-- Header
-    Home *-- Footer
     Home --> Principal
+    Home *-- Footer
     Home --> Conta
     Home --> Avaliar
-    Principal *-- Filtro
     Principal *-- Pesquisa
-    Principal *-- ListaFilmesSeries
-    ListaFilmesSeries *-- CardFilme
-    ListaFilmesSeries *-- CardSerie
+    Principal *-- Filtro
+    Principal *-- Coluna
     Conta *-- Coluna
     Coluna *-- ListaFilmes
+    Coluna *-- ListaSeries
+    ListaFilmes *-- CardFilme
+    ListaSeries *-- CardSerie
     Avaliar *-- DetalhesFilme
     Avaliar *-- FormularioAvaliar
 ```
 
 ## Tecnologias utilizadas
-
+- React e TypeScript
+- React Icons
+- Vite
+- Bootstrap
+- Vitest
+- ESLint
+- Prettier
+- API do TMDB (ainda nao implementamos)
 
 ## Funcionalidades implementadas
 
