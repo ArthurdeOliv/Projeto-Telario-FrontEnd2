@@ -34,4 +34,5 @@
 - Criação dos componentes ListaFilmes e ListaSeries com exportações nomeadas para uso independente.
 - Inclusão da pasta pesquisa para estrutura do projeto.
 - Importação do bootstrap para estilização.
+- Ajuste de pastas para cards e listas.
 - Atualização do diagrama incluindo novas estruturas definidas.
