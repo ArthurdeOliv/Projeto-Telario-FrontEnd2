@@ -19,6 +19,8 @@
 ### Commit de 22/10/2026
 - Implementacao basica nas paginas e componentes vazios para uuma vizualizacao inicial
 - Atualização do diagrama UML no README
+
+### Commit de 23/10/2026
 - Adicionando um destaque visual com border para os componentes e paginas
 - Removendo arquivos nao utilizados 
 
