@@ -1,7 +1,7 @@
 const DetalhesFilme = () => {
 
     return (
-        <div>
+        <div className="border border-warning p-2 m-2">
             <p>DetalhesFilme</p>
         </div>
     )

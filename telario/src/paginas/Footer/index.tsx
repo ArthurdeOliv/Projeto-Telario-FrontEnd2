@@ -1,7 +1,7 @@
 const Footer = () => {
 
     return (
-        <footer>
+        <footer className="border border-secondary p-2 m-2">
             <p>Footer</p>
         </footer>
     )

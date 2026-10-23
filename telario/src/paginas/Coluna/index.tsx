@@ -15,9 +15,11 @@ const Coluna = ({ tamanho, titulo, filmes, series }: ColunaProps) => {
 
     return (
         <div className={`col${tamanho ? `-${tamanho}` : ''}`}>
-            <h2>{titulo}</h2>
-            <ListaFilmes titulo="ListaFilmes" lista={listaFilmes} />
-            <ListaSeries titulo="ListaSeries" lista={listaSeries} />
+            <div className="border border-secondary p-2 m-2">
+                <h2>{titulo}</h2>
+                <ListaFilmes titulo="ListaFilmes" lista={listaFilmes} />
+                <ListaSeries titulo="ListaSeries" lista={listaSeries} />
+            </div>
         </div>
     )
 }

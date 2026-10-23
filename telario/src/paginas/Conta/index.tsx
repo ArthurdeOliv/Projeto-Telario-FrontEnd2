@@ -3,7 +3,7 @@ import Coluna from "../Coluna"
 const Conta = () => {
 
     return (
-        <main>
+        <main className="border border-info p-2 m-2">
             <p>Conta</p>
             <div className="row">
                 <Coluna tamanho={4} titulo="Quero assistir" filmes={[]} series={[]} />

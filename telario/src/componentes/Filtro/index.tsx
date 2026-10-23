@@ -1,7 +1,7 @@
 const Filtro = () => {
 
     return (
-        <div>
+        <div className="border border-info p-2 m-2">
             <p>Filtro</p>
         </div>
     )

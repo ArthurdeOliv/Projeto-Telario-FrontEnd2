@@ -1,7 +1,7 @@
 const FormularioAvaliar = () => {
 
     return (
-        <div>
+        <div className="border border-danger p-2 m-2">
             <p>FormularioAvaliar</p>
         </div>
     )

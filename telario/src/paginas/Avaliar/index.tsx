@@ -4,7 +4,7 @@ import FormularioAvaliar from "../../componentes/FormularioAvaliar"
 const Avaliar = () => {
 
     return (
-        <main>
+        <main className="border border-info p-2 m-2">
             <p>Avaliar</p>
             <DetalhesFilme />
             <FormularioAvaliar />

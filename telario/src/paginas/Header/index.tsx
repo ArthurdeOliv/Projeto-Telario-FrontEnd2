@@ -1,7 +1,7 @@
 const Header = ({ titulo }: { titulo: string }) => {
 
     return (
-        <header>
+        <header className="border border-success p-2 m-2">
             <p>{titulo}</p>
         </header>
     )

@@ -1,7 +1,7 @@
 const CardSerie = () => {
 
     return (
-        <div>
+        <div className="border border-primary">
             <p>CardSerie</p>
         </div>
     )

@@ -23,7 +23,7 @@ const Principal = () => {
     ]
 
     return (
-        <main className="h-100">
+        <main className="h-100 border border-danger p-2 m-2">
             <p>Principal</p>
             <Pesquisa />
             <Filtro />

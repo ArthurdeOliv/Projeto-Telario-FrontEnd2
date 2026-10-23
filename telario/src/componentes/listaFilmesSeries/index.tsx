@@ -5,7 +5,7 @@ import CardSerie from "./CardSerie"
 const ListaFilmes = ({ titulo, lista }: { titulo: string, lista: Filme[] }) => {
 
     return (
-        <>
+        <div className="border border-success p-2 m-2">
             <p>{titulo}</p>
             <ul>
                 {lista.map(filmeSerie => (
@@ -13,7 +13,7 @@ const ListaFilmes = ({ titulo, lista }: { titulo: string, lista: Filme[] }) => {
                 ))}
             </ul>
             <CardFilme />
-        </>
+        </div>
     )
 }
 
@@ -21,7 +21,7 @@ const ListaFilmes = ({ titulo, lista }: { titulo: string, lista: Filme[] }) => {
 const ListaSeries = ({ titulo, lista }: { titulo: string, lista: Serie[] }) => {
 
     return (
-        <>
+        <div className="border border-danger p-2 m-2">
             <p>{titulo}</p>
             <ul>
                 {lista.map(filmeSerie => (
@@ -29,7 +29,7 @@ const ListaSeries = ({ titulo, lista }: { titulo: string, lista: Serie[] }) => {
                 ))}
             </ul>
             <CardSerie />
-        </>
+        </div>
     )
 }
 
