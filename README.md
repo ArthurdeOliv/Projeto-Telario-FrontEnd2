@@ -86,6 +86,7 @@ direction TB
 - Bootstrap
 - Vitest
 - ESLint
+- Prettier
 - API do TMDB (ainda nao implementamos)
 
 ## Funcionalidades implementadas
@@ -93,6 +94,7 @@ direction TB
 
 ## Instruções para instalar, executar, testar e gerar a versão de produção
 - Pré-requisito: Node.js e npm instalados.
+- Caso não tenha instalado, baixe no site https://nodejs.org/pt-br/download
 
 ### Instalação e execução
 
