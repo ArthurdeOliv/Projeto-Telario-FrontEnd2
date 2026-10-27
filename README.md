@@ -86,7 +86,6 @@ direction TB
 - Bootstrap
 - Vitest
 - ESLint
-- Prettier
 - API do TMDB (ainda nao implementamos)
 
 ## Funcionalidades implementadas
