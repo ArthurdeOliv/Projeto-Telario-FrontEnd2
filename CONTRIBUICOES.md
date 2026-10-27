@@ -62,3 +62,5 @@
 - Edição da variável de ambiente VITE_TMDB_API_KEY e "importação" do arquivo .env para acessar a chave da API do TMDB.
 - Exibição dos títulos dos filmes com ferramentas do React.
 - Adição inicial da NavBar em páginas para navegação entre as telas.
+- Correção do README com as novas tecnologias que estão sendo utilizadas.
+- Alteração do modelo interface.
