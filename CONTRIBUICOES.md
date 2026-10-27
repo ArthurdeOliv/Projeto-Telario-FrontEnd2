@@ -55,3 +55,10 @@
 
 ### Commit de 26/10/2026 
 - Complementando as informações de tecnologias utilizadas e instruções
+
+### Commit de 27/10/2026
+- Criação da ListaFilmes para listagem dos filmes.
+- Implementação inicial e básica da listagem de filmes consumindo a API do TMDB com Axios.
+- Edição da variável de ambiente VITE_TMDB_API_KEY e "importação" do arquivo .env para acessar a chave da API do TMDB.
+- Exibição dos títulos dos filmes com ferramentas do React.
+- Adição inicial da NavBar em páginas para navegação entre as telas.

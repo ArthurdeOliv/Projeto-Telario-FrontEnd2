@@ -1,11 +1,11 @@
-interface Filme {
-    id: number
-    titulo: string
+type Filme = {
+    id?: number
+    titulo?: string
     descricao?: string,
-    status: Status
+    status?: Status
 }
 
-interface Serie {
+type Serie = {
     id: number
     titulo: string
     descricao?: string,

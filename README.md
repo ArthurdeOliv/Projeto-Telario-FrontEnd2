@@ -32,6 +32,7 @@ Pretendemos aplicar os requisitos técnicos da seguinte forma:
 - Hooks personalizados: criar hooks para reutilizar lógicas da aplicação, como o acesso e o gerenciamento dos dados salvos no navegador.
 - Navegação entre páginas: teremos páginas separadas para o catálogo/busca, os detalhes de um título, a lista pessoal e o perfil, com rotas entre elas.
 - Consumo de API externa: a busca, a listagem e os detalhes dos títulos vêm da API do TMDB.
+- Usar a biblioteca Axios para fazer as requisições HTTP à API do TMDB, que retorna os dados em JSON.
 - Testes unitários: escrever testes para verificar se funções e componentes importantes estão funcionando como esperado.
 - Persistência no navegador: lista, status, notas, resenhas, tema e perfil local são guardados no localStorage do navegador, como explicado anteriormente.
 - Feedback de carregamento, sucesso, vazio e erro: cada ação importante vai mostrar para o usuário o que está acontecendo, porque lidar com esses casos é necessário para proporcionar uma boa experiência.
@@ -86,8 +87,9 @@ direction TB
 - Bootstrap
 - Vitest
 - ESLint
+- Axios
 - Prettier
-- API do TMDB (ainda nao implementamos)
+- API do TMDB
 
 ## Funcionalidades implementadas
 
@@ -103,6 +105,7 @@ direction TB
 ```
 cd telario
 npm i
+npm i axios
 npm run dev
 ```
 
