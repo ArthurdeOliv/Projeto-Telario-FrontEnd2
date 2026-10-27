@@ -52,3 +52,6 @@
 - Importação do bootstrap para estilização.
 - Ajuste de pastas para cards e listas.
 - Atualização do diagrama incluindo novas estruturas definidas.
+
+### Commit de 26/10/2026 
+- Complementando as informações de tecnologias utilizadas e instruções
