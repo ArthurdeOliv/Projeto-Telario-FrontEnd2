@@ -56,7 +56,7 @@ direction TB
     class ListaSeries
     class CardFilme
     class CardSerie
-    class Conta
+    class PerfilLocal
     class Avaliar
     class DetalhesFilme
     class FormularioAvaliar
@@ -65,12 +65,12 @@ direction TB
     Home *-- Header
     Home --> Principal
     Home *-- Footer
-    Home --> Conta
+    Home --> PerfilLocal
     Home --> Avaliar
     Principal *-- Pesquisa
     Principal *-- Filtro
     Principal *-- Coluna
-    Conta *-- Coluna
+    PerfilLocal *-- Coluna
     Coluna *-- ListaFilmes
     Coluna *-- ListaSeries
     ListaFilmes *-- CardFilme
@@ -93,3 +93,18 @@ direction TB
 
 
 ## Instruções para instalar, executar, testar e gerar a versão de produção
+- Pré-requisito: Node.js e npm instalados.
+
+### Instalação e execução
+
+- Depois de clonar o repositório, entre na pasta do projeto e instale as dependências:
+
+```
+cd telario
+npm i
+npm run dev
+```
+
+- http://localhost:5173 sera mostrado no terminal para acessar a pagina do projeto
+
+- Ja quando a chave da API estiver em funcionamento o usuario devera criar um arquivo .env dentro do diretório executável do projeto e dentro desse arquivo colocar o mesmo conteudo citado no .env.example seguido da chave da API

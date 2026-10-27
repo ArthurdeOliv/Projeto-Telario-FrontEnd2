@@ -1,5 +1,5 @@
-import DetalhesFilme from "../../componentes/DetalhesFilme"
-import FormularioAvaliar from "../../componentes/FormularioAvaliar"
+import DetalhesFilme from "../DetalhesFilme"
+import FormularioAvaliar from "../FormularioAvaliar"
 
 const Avaliar = () => {
 

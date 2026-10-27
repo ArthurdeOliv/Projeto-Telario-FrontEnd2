@@ -1,10 +1,10 @@
-import Coluna from "../Coluna"
+import Coluna from "../../paginas/Coluna"
 
-const Conta = () => {
+const PerfilLocal = () => {
 
     return (
         <main className="border border-info p-2 m-2">
-            <p>Conta</p>
+            <p>PerfilLocal</p>
             <div className="row">
                 <Coluna tamanho={4} titulo="Quero assistir" filmes={[]} series={[]} />
                 <Coluna tamanho={4} titulo="Assistindo" filmes={[]} series={[]} />
@@ -14,4 +14,4 @@ const Conta = () => {
     )
 }
 
-export default Conta
+export default PerfilLocal

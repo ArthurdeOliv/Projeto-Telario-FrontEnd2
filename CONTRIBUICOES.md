@@ -24,6 +24,13 @@
 - Adicionando um destaque visual com border para os componentes e paginas
 - Removendo arquivos nao utilizados 
 
+### Commit de 26/10/2026
+- Atualizando Conta para PerfilLocal como requisitado
+- Excluindo README do diretório executavel do projeto
+- Atualizando UML do projeto
+- Movendo Avaliar, Biblioteca e PerfilLocal (antiga conta) para a pasta componentes 
+- Adicionando instrucoes iniciais de instalacao e execução no README
+- Adicionando a Issue de correcao da Entrega intermediaria 1 no GitHub
 
 ## Nicolas Cardoso da Silva
 
