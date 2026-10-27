@@ -1,6 +1,6 @@
 type Filme = {
     id?: number
-    titulo?: string
+    title?: string
     descricao?: string,
     status?: Status
 }

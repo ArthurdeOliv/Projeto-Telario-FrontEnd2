@@ -25,7 +25,7 @@ const ListaFilmes = () => {
   return (
     <ul className="border border-warning p-2 m-2">
       {filmes.map((filme) => (
-        <li className="border border-succes p-2 m-2">{filme.titulo}</li>
+        <li className="border border-succes p-2 m-2">{filme.title}</li>
       ))}
     </ul>
   );
