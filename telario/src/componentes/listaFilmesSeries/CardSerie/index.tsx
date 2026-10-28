@@ -18,8 +18,6 @@ const CardSerie = (props: Props) => {
         </div>
         <div className="series-info">
           <p>{serie.name}</p>
-          <p>{serie.overview}</p>
-          <p>Data da primeira exibição: {serie.first_air_date}</p>
           <p>{serie.vote_average.toFixed(2)}</p>
         </div>
       </div>

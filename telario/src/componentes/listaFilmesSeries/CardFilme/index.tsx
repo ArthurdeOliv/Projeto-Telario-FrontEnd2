@@ -18,8 +18,6 @@ const CardFilme = (props: Props) => {
         </div>
         <div className="filme-info ">
           <h5>{filme.title}</h5>
-            <p>{filme.overview}</p>
-            <p>Data: {filme.release_date}</p>
             <p>{filme.vote_average.toFixed(2)}</p>
         </div>
       </div>
