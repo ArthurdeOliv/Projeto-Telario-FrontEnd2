@@ -70,3 +70,7 @@
 - Adição inicial da NavBar em páginas para navegação entre as telas.
 - Correção do README com as novas tecnologias que estão sendo utilizadas.
 - Alteração do modelo interface.
+
+### Commit de 28/10/2026
+- Correção dos tipos de filmes e séries de acordo com o retorno da API do TMDB, para que possam ser acessadas e exibidos corretamente na tela.
+- Adição da exibição da descição, data, nota e outros dados dos filmes e séries na tela. 

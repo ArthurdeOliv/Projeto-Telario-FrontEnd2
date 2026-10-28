@@ -42,14 +42,29 @@ const Catalogo = () => {
       <ul className="border border-success p-2 m-2">
         {filmes.map((filme) => (
           <li key={filme.id} className="border border-success p-2 m-2">
-            {filme.title}
+            <p>{filme.title}</p>
+            <p>{filme.overview}</p>
+            <p>Data de lançamento: {filme.release_date}</p>
+            <img
+              src={`https://image.tmdb.org/t/p/w500/${filme.poster_path}`}
+              alt="poster do filme"
+            />
+            <p>{filme.vote_average.toFixed(2)}</p>
+            
           </li>
         ))}
       </ul>
       <ul className="border border-danger p-2 m-2">
         {series.map((serie) => (
           <li key={serie.id} className="border border-danger p-2 m-2">
-            {serie.name}
+            <p>{serie.name}</p>
+            <p>{serie.overview}</p>
+            <p>Data da primeira exibição: {serie.first_air_date}</p>
+            <img
+              src={`https://image.tmdb.org/t/p/w500/${serie.poster_path}`}
+              alt="poster da série"
+            />
+            <p>{serie.vote_average.toFixed(2)}</p>
           </li>
         ))}
       </ul>
