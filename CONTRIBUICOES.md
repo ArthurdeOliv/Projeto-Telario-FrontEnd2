@@ -32,6 +32,12 @@
 - Adicionando instrucoes iniciais de instalacao e execução no README
 - Adicionando a Issue de correcao da Entrega intermediaria 1 no GitHub
 
+### Commit de 26/10/2026
+- Atualizacao do diagrama UML no README
+- Atualizacao de pequenos erros no codigo onde o codigo requisitava um item e API retornava outro
+- Alteracao do ListaFilmes para catalogo para melhor organizacao, visto q existiam dois ListaFilmes distindo no projeto
+- Inclusao da logica para Series no catalogo usando a mesma logica dos filmes
+
 ## Nicolas Cardoso da Silva
 
 ### Commit de 20/10/2026

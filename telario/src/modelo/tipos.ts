@@ -6,11 +6,11 @@ type Filme = {
 }
 
 type Serie = {
-    id: number
-    titulo: string
+    id?: number
+    name?: string
     descricao?: string,
-    status: Status,
-    episodios: number
+    status?: Status,
+    episodios?: number
 }
 
 type Status = "Quero assistir" | "Assistindo" | "Visto"

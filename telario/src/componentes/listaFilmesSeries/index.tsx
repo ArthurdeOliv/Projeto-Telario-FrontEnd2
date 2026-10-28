@@ -8,7 +8,7 @@ const ListaFilmes = ({ titulo, lista }: { titulo: string; lista: Filme[] }) => {
       <p>{titulo}</p>
       <ul>
         {lista.map((filmeSerie) => (
-          <li key={filmeSerie.id}>{filmeSerie.titulo}</li>
+          <li key={filmeSerie.id}>{filmeSerie.title}</li>
         ))}
       </ul>
       <CardFilme />
@@ -22,7 +22,7 @@ const ListaSeries = ({ titulo, lista }: { titulo: string; lista: Serie[] }) => {
       <p>{titulo}</p>
       <ul>
         {lista.map((filmeSerie) => (
-          <li key={filmeSerie.id}>{filmeSerie.titulo}</li>
+          <li key={filmeSerie.id}>{filmeSerie.name}</li>
         ))}
       </ul>
       <CardSerie />

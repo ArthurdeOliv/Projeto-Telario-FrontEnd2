@@ -2,13 +2,13 @@ import type { Filme, Serie } from "../../modelo/tipos";
 import Coluna from "../Coluna";
 import Pesquisa from "../../componentes/Pesquisa";
 import Filtro from "../../componentes/Filtro";
-import ListaFilmes from "../../componentes/listaFilmesSeries/ListaFilmes";
+import ListaFilmes from "../../componentes/listaFilmesSeries/Catalogo";
 
 const Principal = () => {
   const filmes: Filme[] = [
     {
       id: 1,
-      titulo: "Exemplo de filme",
+      title: "Exemplo de filme",
       status: "Quero assistir",
     },
   ];
@@ -16,7 +16,7 @@ const Principal = () => {
   const series: Serie[] = [
     {
       id: 2,
-      titulo: "Exemplo de série",
+      name: "Exemplo de série",
       status: "Quero assistir",
       episodios: 10,
     },

@@ -48,8 +48,10 @@ direction TB
     class App
     class Home
     class Header
+    class NavBar
     class Footer
     class Principal
+    class Catalogo
     class Pesquisa
     class Filtro
     class Coluna
@@ -64,10 +66,12 @@ direction TB
 
     App --> Home
     Home *-- Header
+    Home *-- NavBar
     Home --> Principal
     Home *-- Footer
     Home --> PerfilLocal
     Home --> Avaliar
+    Principal *-- Catalogo
     Principal *-- Pesquisa
     Principal *-- Filtro
     Principal *-- Coluna
@@ -105,10 +109,9 @@ direction TB
 ```
 cd telario
 npm i
-npm i axios
 npm run dev
 ```
 
 - http://localhost:5173 sera mostrado no terminal para acessar a pagina do projeto
 
-- Ja quando a chave da API estiver em funcionamento o usuario devera criar um arquivo .env dentro do diretório executável do projeto e dentro desse arquivo colocar o mesmo conteudo citado no .env.example seguido da chave da API
+- O usuario devera criar um arquivo .env dentro do diretório executável do projeto e dentro desse arquivo colocar o mesmo conteudo citado no .env.example seguido da chave da API
