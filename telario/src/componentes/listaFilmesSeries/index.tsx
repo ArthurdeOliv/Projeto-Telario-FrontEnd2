@@ -6,12 +6,11 @@ const ListaFilmes = ({ titulo, lista }: { titulo: string; lista: Filme[] }) => {
   return (
     <div className="border border-success p-2 m-2">
       <p>{titulo}</p>
-      <ul>
-        {lista.map((filmeSerie) => (
-          <li key={filmeSerie.id}>{filmeSerie.title}</li>
-        ))}
-      </ul>
-      <CardFilme />
+      {lista.map((filme) => (
+        <div key={filme.id} className="mb-2">
+          <CardFilme filme={filme} />
+        </div>
+      ))}
     </div>
   );
 };
@@ -20,12 +19,11 @@ const ListaSeries = ({ titulo, lista }: { titulo: string; lista: Serie[] }) => {
   return (
     <div className="border border-danger p-2 m-2">
       <p>{titulo}</p>
-      <ul>
-        {lista.map((filmeSerie) => (
-          <li key={filmeSerie.id}>{filmeSerie.name}</li>
-        ))}
-      </ul>
-      <CardSerie />
+      {lista.map((serie) => (
+        <div key={serie.id} className="mb-2">
+          <CardSerie serie={serie} />
+        </div>
+      ))}
     </div>
   );
 };

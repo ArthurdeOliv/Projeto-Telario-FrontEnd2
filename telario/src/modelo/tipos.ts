@@ -4,7 +4,8 @@ type Filme = {
     overview: string,
     vote_average: number,
     release_date: string,
-    poster_path: string
+    poster_path: string,
+    status?: Status
 }
 
 type Serie = {
@@ -13,7 +14,9 @@ type Serie = {
     overview: string,
     poster_path: string,
     vote_average: number,
-    first_air_date: string
+    first_air_date: string,
+    status?: Status,
+    episodios?: number
 }
 
 type Status = "Quero assistir" | "Assistindo" | "Visto"

@@ -9,6 +9,10 @@ const Principal = () => {
     {
       id: 1,
       title: "Exemplo de filme",
+      overview: "",
+      poster_path: "",
+      vote_average: 0,
+      release_date: "",
       status: "Quero assistir",
     },
   ];
@@ -17,6 +21,10 @@ const Principal = () => {
     {
       id: 2,
       name: "Exemplo de série",
+      overview: "",
+      poster_path: "",
+      vote_average: 0,
+      first_air_date: "",
       status: "Quero assistir",
       episodios: 10,
     },

@@ -1,6 +1,8 @@
 import axios from "axios";
 import { useEffect, useState } from "react";
 import type { Filme, Serie } from "../../../modelo/tipos";
+import CardFilme from "../CardFilme";
+import CardSerie from "../CardSerie";
 
 const Catalogo = () => {
   const [filmes, setFilmes] = useState<Filme[]>([]);
@@ -39,35 +41,21 @@ const Catalogo = () => {
 
   return (
     <div className="border border-warning p-2 m-2">
-      <ul className="border border-success p-2 m-2">
+      <div className="row">
         {filmes.map((filme) => (
-          <li key={filme.id} className="border border-success p-2 m-2">
-            <p>{filme.title}</p>
-            <p>{filme.overview}</p>
-            <p>Data de lançamento: {filme.release_date}</p>
-            <img
-              src={`https://image.tmdb.org/t/p/w500/${filme.poster_path}`}
-              alt="poster do filme"
-            />
-            <p>{filme.vote_average.toFixed(2)}</p>
-            
-          </li>
+          <div key={filme.id} className="col-md-4 mb-3">
+            <CardFilme filme={filme} />
+          </div>
         ))}
-      </ul>
-      <ul className="border border-danger p-2 m-2">
+      </div>
+
+      <div className="row">
         {series.map((serie) => (
-          <li key={serie.id} className="border border-danger p-2 m-2">
-            <p>{serie.name}</p>
-            <p>{serie.overview}</p>
-            <p>Data da primeira exibição: {serie.first_air_date}</p>
-            <img
-              src={`https://image.tmdb.org/t/p/w500/${serie.poster_path}`}
-              alt="poster da série"
-            />
-            <p>{serie.vote_average.toFixed(2)}</p>
-          </li>
+          <div key={serie.id} className="col-md-4 mb-3">
+            <CardSerie serie={serie} />
+          </div>
         ))}
-      </ul>
+      </div>
     </div>
   );
 };

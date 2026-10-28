@@ -32,11 +32,16 @@
 - Adicionando instrucoes iniciais de instalacao e execução no README
 - Adicionando a Issue de correcao da Entrega intermediaria 1 no GitHub
 
-### Commit de 26/10/2026
+### Commit de 28/10/2026
 - Atualizacao do diagrama UML no README
 - Atualizacao de pequenos erros no codigo onde o codigo requisitava um item e API retornava outro
 - Alteracao do ListaFilmes para catalogo para melhor organizacao, visto q existiam dois ListaFilmes distindo no projeto
-- Inclusao da logica para Series no catalogo usando a mesma logica dos filmes
+- Inclusao da logica para Series no catalogo usando a mesma logica dos filmes\
+- Implementacao dos componentes CardFilme e CardSerie para exibir deles
+- Integracao dos card no catalogo removendo a logicca do card doi catalogo para dessa forma puxar do componente
+- Atualizacao dos componentes ListaFilmes e ListaSeries para utilizar os cards implementados
+- Adicao de episodios para tipo serie e status para ambos os tipos
+- Ajuste no principal para receber os dados dos filmes e series
 
 ## Nicolas Cardoso da Silva
 
