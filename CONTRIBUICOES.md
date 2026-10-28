@@ -48,7 +48,7 @@
 ### Commit de 20/10/2026
 - Commit inicial inicializando o projeto com o vite
   
-### Commit de 21/10/2026
+### Commits de 21/10/2026
 - Criação do diretório modelo, incluindo os tipos FilmeSerie e Status para representar os filmes e séries e seus status.
 - Criação do componentes ListaFilmesSeries e para organizar os títulos.
 - Adição da página coluna para que as páginas sejam organizadas no futuro. 
@@ -56,7 +56,7 @@
 - Ajuste de diretório das páginas Header e footer.
 - Criação das páginas Conta e Biblioteca, porém sem nenhuma implementação.
 
-### Commit de 22/10/2026
+### Commits de 22/10/2026
 - Separação dos tipos Filme e Serie no modelo, incluindo a quantidade de episódios para séries.
 - Criação dos componentes ListaFilmes e ListaSeries com exportações nomeadas para uso independente.
 - Inclusão da pasta pesquisa para estrutura do projeto.
@@ -67,7 +67,7 @@
 ### Commit de 26/10/2026 
 - Complementando as informações de tecnologias utilizadas e instruções
 
-### Commit de 27/10/2026
+### Commits de 27/10/2026
 - Criação da ListaFilmes para listagem dos filmes.
 - Implementação inicial e básica da listagem de filmes consumindo a API do TMDB com Axios.
 - Edição da variável de ambiente VITE_TMDB_API_KEY e "importação" do arquivo .env para acessar a chave da API do TMDB.
@@ -76,6 +76,9 @@
 - Correção do README com as novas tecnologias que estão sendo utilizadas.
 - Alteração do modelo interface.
 
-### Commit de 28/10/2026
+### Commits de 28/10/2026
 - Correção dos tipos de filmes e séries de acordo com o retorno da API do TMDB, para que possam ser acessadas e exibidos corretamente na tela.
 - Adição da exibição da descição, data, nota e outros dados dos filmes e séries na tela. 
+- Organização dos cards de filmes e séries em uma grade no catálogo.
+- Ajustes nos cards para usar itens de lista, preencher melhor o espaço disponível e exibir as notas com duas casas decimais.
+- Alteração do layout dos cards para que fiquem com altura uniforme e preencham melhor o espaço disponível.

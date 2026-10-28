@@ -41,23 +41,18 @@ const Catalogo = () => {
 
   return (
     <div className="border border-warning p-2 m-2">
-      <div className="row">
+      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4 border border-success p-2">
         {filmes.map((filme) => (
-          <div key={filme.id} className="col-md-4 mb-3">
-            <CardFilme filme={filme} />
-          </div>
+          <CardFilme key={filme.id} filme={filme} />
         ))}
-      </div>
+      </ul>
 
-      <div className="row">
+      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4 border border-danger p-2">
         {series.map((serie) => (
-          <div key={serie.id} className="col-md-4 mb-3">
-            <CardSerie serie={serie} />
-          </div>
+          <CardSerie key={serie.id} serie={serie} />
         ))}
-      </div>
+      </ul>
     </div>
   );
 };
-
 export default Catalogo;
