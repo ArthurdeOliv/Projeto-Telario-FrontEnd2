@@ -7,7 +7,7 @@ interface Props {
 const CardSerie = (props: Props) => {
   const serie = props.serie;
   return (
-    <li className="col border border-danger p-2 d-flex flex-column h-100">
+    <li className="col p-2 d-flex flex-column h-100">
       <div className="w-100 h-100 rounded-3 overflow-hidden">
         <div className="poster-serie">
         <img
@@ -18,7 +18,7 @@ const CardSerie = (props: Props) => {
         </div>
         <div className="series-info">
           <p>{serie.name}</p>
-          <p>{serie.vote_average.toFixed(2)}</p>
+          <p>Nota TMDB: {serie.vote_average.toFixed(2)}</p>
         </div>
       </div>
     </li>

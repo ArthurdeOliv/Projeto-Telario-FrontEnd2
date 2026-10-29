@@ -6,7 +6,7 @@ import NavBar from "../NavBar"
 const Home = () => {
 
     return (
-        <div className="home border border-dark p-2">
+        <div className="bg-black text-white p-4 font-monospace">
             <Header titulo="Telário"/>
             <NavBar/>
             <Principal/>

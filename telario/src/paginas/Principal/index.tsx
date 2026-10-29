@@ -31,26 +31,10 @@ const Principal = () => {
   ];
 
   return (
-    <main className="h-100 border border-danger p-2 m-2">
-      <p>Principal</p>
+    <main className="">
       <Pesquisa />
       <Filtro />
       <ListaFilmes />
-      <div className="row">
-        <Coluna
-          tamanho={4}
-          titulo="Quero assistir"
-          filmes={filmes}
-          series={series}
-        />
-        <Coluna
-          tamanho={4}
-          titulo="Assistindo"
-          filmes={filmes}
-          series={series}
-        />
-        <Coluna tamanho={4} titulo="Visto" filmes={filmes} series={series} />
-      </div>
     </main>
   );
 };

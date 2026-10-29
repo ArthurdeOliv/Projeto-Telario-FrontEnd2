@@ -82,3 +82,13 @@
 - Organização dos cards de filmes e séries em uma grade no catálogo.
 - Ajustes nos cards para usar itens de lista, preencher melhor o espaço disponível e exibir as notas com duas casas decimais.
 - Alteração do layout dos cards para que fiquem com altura uniforme e preencham melhor o espaço disponível.
+
+### Commit de 29/10/2026
+- Criação do componente de ícones reutilizáveis para busca, filtro, marca do Telário e redes sociais.
+- Atualização do cabeçalho com ícones e centralização do título.
+- Reformulação da página inicial com fundo escuro, texto claro e fonte.
+- Organização da navegação entre Catálogo, Biblioteca e Perfil.
+- Implementação do rodapé com direitos reservados e informações de contato.
+- Substituição dos textos provisórios dos componentes de pesquisa e filtro por ícones.
+- Ajustes visuais no catálogo e nos cards, removendo bordas de desenvolvimento e identificando as notas como notas do TMDB.
+- Simplificação da área principal para exibir pesquisa, filtro e catálogo.

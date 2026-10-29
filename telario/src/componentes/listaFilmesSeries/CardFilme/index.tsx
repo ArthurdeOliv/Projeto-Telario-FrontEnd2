@@ -7,7 +7,7 @@ interface Props {
 const CardFilme = (props: Props) => {
   const filme = props.filme;
   return (
-    <li className="col border border-success p-2 d-flex flex-column h-100">
+    <li className="col  p-2 d-flex flex-column h-100">
       <div className="w-100 h-100 rounded-3 overflow-hidden">
         <div className="poster-filme">
           <img
@@ -18,7 +18,7 @@ const CardFilme = (props: Props) => {
         </div>
         <div className="filme-info ">
           <h5>{filme.title}</h5>
-            <p>{filme.vote_average.toFixed(2)}</p>
+            <p>Nota TMDB: {filme.vote_average.toFixed(2)}</p>
         </div>
       </div>
     </li>

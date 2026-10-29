@@ -40,14 +40,14 @@ const Catalogo = () => {
   }, []);
 
   return (
-    <div className="border border-warning p-2 m-2">
-      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4 border border-success p-2">
+    <div className="">
+      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
         {filmes.map((filme) => (
           <CardFilme key={filme.id} filme={filme} />
         ))}
       </ul>
 
-      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4 border border-danger p-2">
+      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
         {series.map((serie) => (
           <CardSerie key={serie.id} serie={serie} />
         ))}
