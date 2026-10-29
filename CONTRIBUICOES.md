@@ -43,6 +43,10 @@
 - Adicao de episodios para tipo serie e status para ambos os tipos
 - Ajuste no principal para receber os dados dos filmes e series
 
+### Commit de 29/10/2026
+- Implementacao da pesquisa de filmes e series por titulo busccando diretamente da API
+- Remocao das listas de exemplo do principal para utilizar os dados carregados pela API
+
 ## Nicolas Cardoso da Silva
 
 ### Commit de 20/10/2026

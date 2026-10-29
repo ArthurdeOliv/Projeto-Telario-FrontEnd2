@@ -1,43 +1,45 @@
-import axios from "axios";
-import { useEffect, useState } from "react";
-import type { Filme, Serie } from "../../../modelo/tipos";
-import CardFilme from "../CardFilme";
-import CardSerie from "../CardSerie";
+import axios from "axios"
+import { useEffect, useState } from "react"
+import type { Filme, Serie } from "../../../modelo/tipos"
+import CardFilme from "../CardFilme"
+import CardSerie from "../CardSerie"
 
-const Catalogo = () => {
+const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
   const [filmes, setFilmes] = useState<Filme[]>([]);
   const [series, setSeries] = useState<Serie[]>([]);
-  
   const getMovies = () => {
+    const endereco = tituloBuscado ? "https://api.themoviedb.org/3/search/movie" : "https://api.themoviedb.org/3/movie/popular"
     axios
-      .get<{ results: Filme[] }>("https://api.themoviedb.org/3/movie/popular", {
+      .get<{ results: Filme[] }>(endereco, {
         params: {
           api_key: import.meta.env.VITE_TMDB_API_KEY,
-          language: "pt-BR",
-        },
+          language: "pt-BR", 
+          query: tituloBuscado
+        }
       })
       .then((resposta) => {
         setFilmes(resposta.data.results);
-      });
-  };
+      })
+  }
 
   const getSeries = () => {
+    const endereco = tituloBuscado ? "https://api.themoviedb.org/3/search/tv" : "https://api.themoviedb.org/3/tv/popular"
     axios
-      .get<{ results: Serie[] }>("https://api.themoviedb.org/3/tv/popular", {
+      .get<{ results: Serie[] }>(endereco, {
         params: {
           api_key: import.meta.env.VITE_TMDB_API_KEY,
-          language: "pt-BR",
-        },
+          language: "pt-BR", 
+          query: tituloBuscado
+        }
       })
       .then((resposta) => {
         setSeries(resposta.data.results);
-      });
-  };
-  
+      })
+  }
   useEffect(() => {
-    getMovies();
-    getSeries();
-  }, []);
+    getMovies()
+    getSeries()
+  }, [tituloBuscado])
 
   return (
     <div className="">
@@ -53,6 +55,6 @@ const Catalogo = () => {
         ))}
       </ul>
     </div>
-  );
-};
-export default Catalogo;
+  )
+}
+export default Catalogo
