@@ -17,7 +17,7 @@ const CardSerie = (props: Props) => {
         />
         </div>
         <div className="series-info">
-          <p>{serie.name}</p>
+          <h5>{serie.name}</h5>
           <p>Nota TMDB: {serie.vote_average.toFixed(2)}</p>
         </div>
       </div>

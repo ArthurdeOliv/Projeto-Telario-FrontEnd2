@@ -6,7 +6,7 @@ const Pesquisa = ({ buscarTitulo }: { buscarTitulo: (titulo: string) => void }) 
 
   return (
     <form
-      className="border p-3 m-1 rounded"
+      className="m-1"
       onSubmit={(enviarForm) => {
         enviarForm.preventDefault()
 
@@ -17,9 +17,19 @@ const Pesquisa = ({ buscarTitulo }: { buscarTitulo: (titulo: string) => void }) 
         }
       }}
     >
-      <Search />
-      <input ref={campoPesquisa} />
-      <button>Pesquisar</button>
+     <div className="input-group input-group-lg">
+        <span className="input-group-text bg-dark text-white border-secondary">
+          <Search />
+        </span>
+        <button className="btn btn-outline-secondary bg-dark" type="submit">
+          Pesquisar
+        </button>
+        <input 
+          type="text" 
+          className="form-control text-white bg-dark border-secondary shadow-none"
+          ref={campoPesquisa} 
+        />
+      </div>
     </form>
   )
 }

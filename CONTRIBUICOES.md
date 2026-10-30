@@ -96,3 +96,6 @@
 - Substituição dos textos provisórios dos componentes de pesquisa e filtro por ícones.
 - Ajustes visuais no catálogo e nos cards, removendo bordas de desenvolvimento e identificando as notas como notas do TMDB.
 - Simplificação da área principal para exibir pesquisa, filtro e catálogo.
+
+### Commit de 30/10/2026
+- Ajustes visuais no campo de pesquisa utilizando o bootstrap.
