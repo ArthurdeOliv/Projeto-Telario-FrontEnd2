@@ -74,7 +74,6 @@ direction TB
     Principal *-- Catalogo
     Principal *-- Pesquisa
     Principal *-- Filtro
-    Principal *-- Coluna
     PerfilLocal *-- Coluna
     Coluna *-- ListaFilmes
     Coluna *-- ListaSeries

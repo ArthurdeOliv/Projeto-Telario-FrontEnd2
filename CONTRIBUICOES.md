@@ -47,6 +47,14 @@
 - Implementacao da pesquisa de filmes e series por titulo busccando diretamente da API
 - Remocao das listas de exemplo do principal para utilizar os dados carregados pela API
 
+### Commit de 31/10/2026
+- Removendo o componente biblioteca, visto q o mesmo nao faz mais sentido no projeto pois sua logica é equivalente ao catalogo
+- Criacao do formulario de avaliacao, com botoes para selecionar notas de 1 a 5 e definir o status do titulo
+- Implementando uma estrutura inicial visual da pagina avaliar
+- Adicionando o conteudo presente da antiga bibloteca no PerfiLocal
+- Atualizacao do diagrama UML no README
+
+
 ## Nicolas Cardoso da Silva
 
 ### Commit de 20/10/2026

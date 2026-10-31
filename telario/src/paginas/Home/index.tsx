@@ -2,7 +2,8 @@ import Header from "../Header"
 import Footer from "../Footer"
 import Principal from "../Principal"
 import NavBar from "../NavBar"
-import Biblioteca from "../../componentes/Biblioteca"
+import PerfilLocal from "../../componentes/PerfilLocal"
+import Avaliar from "../../componentes/Avaliar"
 
 const Home = () => {
 
