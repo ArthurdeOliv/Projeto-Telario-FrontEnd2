@@ -100,7 +100,7 @@
 ### Commit de 30/10/2026
 - Ajustes visuais no campo de pesquisa utilizando o bootstrap.
 
-### Commit de 31/10/2026
+### Commits de 31/10/2026
 - Criação do componente BotaoEnviar para adicionar filmes e séries à lista pessoal.
 - Implementação da lógica para adicionar filmes e séries à lista pessoal, armazenando os dados no localStorage do navegador.
 - Configuração do card de filmes e séries para exibir o botão de adicionar à lista pessoal.

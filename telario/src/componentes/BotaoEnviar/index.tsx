@@ -23,7 +23,7 @@ const BotaoEnviar = ({ filme, serie }: Props) => {
         if (serie) salvarSerie(serie)
       }}
     >
-      <button className= "rounded btn btn-dark border-secondary" type="submit" title="Adicionar a lista">
+      <button className= "rounded btn btn-dark border-secondary" type="submit" title="Adicionar à lista">
         <Plus/>
       </button>
     </form>
