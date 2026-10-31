@@ -113,3 +113,5 @@
 - Implementação da lógica para adicionar filmes e séries à lista pessoal, armazenando os dados no localStorage do navegador.
 - Configuração do card de filmes e séries para exibir o botão de adicionar à lista pessoal.
 - Adição da biblioteca para exibir os filmes e séries adicionados à lista pessoal, com status, nota e resenha, porem sem implementação real.
+- Melhora da lógica para adicionar filmes e séries à lista pessoal, evitando duplicatas e permitindo a adição de novos filmes e sérires sem sobreescrever os dados existentes.
+- Corrigindo o footer para que ele ocupe toda a largura da tela.

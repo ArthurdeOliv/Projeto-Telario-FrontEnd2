@@ -8,11 +8,13 @@ import Avaliar from "../../componentes/Avaliar"
 const Home = () => {
 
     return (
-        <div className="bg-black text-white p-4 font-monospace">
-            <Header titulo="Telário"/>
-            <NavBar/>
-            <Principal/>
-            <Footer/>
+        <div className="bg-black text-white font-monospace min-vh-100">
+            <div className="p-4">
+                <Header titulo="Telário" />
+                <NavBar />
+                <Principal />
+            </div>
+            <Footer />
         </div>
     )
 
