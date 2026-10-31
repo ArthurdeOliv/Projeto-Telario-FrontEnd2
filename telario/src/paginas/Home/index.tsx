@@ -2,6 +2,7 @@ import Header from "../Header"
 import Footer from "../Footer"
 import Principal from "../Principal"
 import NavBar from "../NavBar"
+import Biblioteca from "../../componentes/Biblioteca"
 
 const Home = () => {
 

@@ -5,7 +5,7 @@ import { FaSearch } from "react-icons/fa";
 import { BsFilterLeft } from "react-icons/bs";
 import { MdMovieFilter } from "react-icons/md";
 import { IoLibraryOutline } from "react-icons/io5";
-
+import { FaPlus } from "react-icons/fa";
 const Library = () =>{
     return <IoLibraryOutline />
 }
@@ -34,4 +34,8 @@ const Whatsapp = () =>{
     return <FaWhatsapp />
 }
 
-export {Whatsapp, Email, Instagram, Search, Filter, Movie, Library}
+const Plus = () =>{
+    return <FaPlus />
+}
+
+export {Whatsapp, Email, Instagram, Search, Filter, Movie, Library, Plus}
