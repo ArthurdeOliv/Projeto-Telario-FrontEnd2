@@ -98,8 +98,15 @@ direction TB
 
 
 ## Instruções para instalar, executar, testar e gerar a versão de produção
-- Pré-requisito: Node.js e npm instalados.
-- Caso não tenha instalado, baixe no site https://nodejs.org/pt-br/download
+- Pré-requisito: Node.js e npm instalados e chave da api TMDB.
+- Caso não tenha instalado o node, baixe no site https://nodejs.org/pt-br/download
+- Caso não tenha a chave da api TMDB siga o seguinte processo:
+1. Entre no site https://www.themoviedb.org/?language=pt-BR e entre na sua conta (crie uma caso não tenha)
+2. Clique no ícone de perfil e acessa as suas configurações.
+3. Clique em API
+4. Clique em solicitar chave da API
+5. Diga que "sim" é para o uso pessoal e aceite os termos
+6. Preencha o formulário e em seguida sua chave da API ja estará disponível 
 
 ### Instalação e execução
 
