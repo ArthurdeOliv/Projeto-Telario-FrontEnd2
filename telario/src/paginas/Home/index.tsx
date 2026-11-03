@@ -13,6 +13,7 @@ const Home = () => {
                 <Header titulo="Telário" />
                 <NavBar />
                 <Principal />
+                <PerfilLocal/>
             </div>
             <Footer />
         </div>

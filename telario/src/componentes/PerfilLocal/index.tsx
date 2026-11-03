@@ -1,5 +1,7 @@
 import type { Filme, Serie } from "../../modelo/tipos";
 import Coluna from "../../paginas/Coluna";
+import CardFilmeNaLista from "../listaFilmesSeries/CardFilmeNaLista";
+import CardSerieNaLista from "../listaFilmesSeries/CardSerieNaLista";
 
 const filmes: Filme[] = [
   {
@@ -26,14 +28,39 @@ const series: Serie[] = [
   },
 ]
 
+
+const ExibirNaLista = () => {
+  const filmes = localStorage.getItem('filmes')
+  const series = localStorage.getItem('series')
+  if (filmes !== null && series !== null) {
+    const objFilmes: Filme[] = JSON.parse(filmes)
+    const objSeries: Serie[] = JSON.parse(series)
+    return <div>
+      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
+        {objFilmes.map((filme) => (
+          <CardFilmeNaLista key={filme.id} filme={filme} />
+        ))}
+      </ul>
+      <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
+        {objSeries.map((serie) => (
+          <CardSerieNaLista key={serie.id} serie={serie} />
+        ))}
+      </ul>
+    </div>
+  }
+
+}
+
+
 const PerfilLocal = () => {
   return (
     <main className="border border-secondary p-2 m-2">
       <h3>Perfil</h3>
 
-        <div>
-            <h4 className="pt-4 ps-3">Minha Lista</h4>
-        </div>
+      <div>
+        <h4 className="pt-4 ps-3">Minha Lista</h4>
+        <ExibirNaLista />
+      </div>
 
       <div className="row">
         <Coluna

@@ -118,3 +118,9 @@
 
 ### Commit de 02/11/2026
 - Incluindo instruções no arquivo README.md para que o usuário consiga a chave da API TMDB
+
+### Commit de 03/11/2026
+- Exibição no Perfil dos filmes e séries salvos no localStorage.
+- Criação dos cards de filmes e séries da lista pessoal com o botão de remoção.
+- Criação do componente BotaoRemover para remover filmes ou séries da lista salva no localStorage.
+- Implementação da lógica básica para remover filmes e séries da lista pessoal, atualizando o localStorage e a exibição na tela.
