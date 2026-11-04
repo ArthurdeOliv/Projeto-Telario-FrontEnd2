@@ -8,10 +8,11 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Projeto:** Telário  
 **Nota provisória:** 9,0
 
-| Entrega   | commit    | data       | peso |      nota |
-| --------- | --------- | ---------- | ---: | --------: |
-| proposta  | `1faf1c9` | 22/10/2026 |    — | Corrigida |
-| entrega 1 | `589247d` | 23/10/2026 |  7,5 |       9,0 |
+| etapa         | commit    | data       | entrega    | peso |      nota |
+| ------------- | --------- | ---------- | ---------- | ---: | --------: |
+| proposta      | `1faf1c9` | 14/10/2026 | 22/10/2026 |    — | corrigida |
+| entrega 1     | `589247d` | 25/10/2026 | 23/10/2026 |  7,5 |       9,0 |
+| recuperação 1 | `a9b50fd` | 01/11/2026 | 26/10/2026 |  7,5 |       9,0 |
 
 ## Proposta
 
@@ -31,6 +32,14 @@ Avaliação do projeto da disciplina Programação Frontend II.
 - Completar o planejamento técnico.
 - Tratar conta como perfil local e proteger a chave da TMDB.
 
+### Correção da proposta
+
+**Resultado:** CORRIGIDA
+
+- O README declara a modalidade correta.
+- Persistência, feedback, perfil local e proteção da chave da TMDB foram definidos.
+- A justificativa técnica foi ampliada.
+
 ## Entrega 1
 
 **Prazo da entrega:** 25/10/2026  
@@ -40,28 +49,36 @@ Avaliação do projeto da disciplina Programação Frontend II.
 
 ### Rubrica aplicada
 
-| Critério                                    | Pontos possíveis | Pontos obtidos |
+| critério                                    | pontos possíveis | pontos obtidos |
 | ------------------------------------------- | ---------------: | -------------: |
-| Correção da proposta                        |              2,0 |            2,0 |
-| Estrutura inicial de páginas e componentes  |              4,5 |            4,0 |
-| Documentação do planejamento no README      |              2,5 |            2,0 |
-| Configuração mínima e organização da equipe |              1,0 |            1,0 |
+| correção da proposta                        |              2,0 |            2,0 |
+| estrutura inicial de páginas e componentes  |              4,5 |            4,0 |
+| documentação do planejamento no README      |              2,5 |            2,0 |
+| configuração mínima e organização da equipe |              1,0 |            1,0 |
 | **Total**                                   |         **10,0** |        **9,0** |
 
-### Correção da proposta
-
-**Resultado:** CORRIGIDA
-
-- O README declara a modalidade correta.
-- Persistência, feedback, perfil local e proteção da chave da TMDB foram definidos.
-- A justificativa técnica foi ampliada.
-
 ### Requisitos da etapa
-
-**Resultado:** PARCIALMENTE ATENDIDOS
 
 - Páginas e componentes estão presentes e implementados.
 - A documentação do planejamento está completa.
 - Tipagem estrita e `CONTRIBUICOES.md` estão presentes.
 - O `telario/README.md`, no diretório executável do projeto, permanece com o conteúdo padrão do template do Vite.
 - Os elementos `Avaliar`, `Biblioteca` e `Conta` deveriam estar em componentes.
+
+### Recuperação
+
+**Prazo da recuperação:** 01/11/2026
+**Data da entrega da recuperação:** 26/10/2026
+**Issue:** [#1 — Recuperação — entrega intermediária 1](https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-8/issues/1)
+**Commit avaliado:** `a9b50fd`
+**Nota após recuperação:** 9,0
+
+O README padrão foi removido, `strict` e `CONTRIBUICOES.md` estão presentes, e os elementos foram reorganizados como componentes. A documentação ainda precisa detalhar melhor funcionalidades e comandos; a implementação funcional será verificada nas etapas seguintes.
+
+| critério                                    | pontos possíveis | pontos obtidos |
+| ------------------------------------------- | ---------------: | -------------: |
+| correção da proposta                        |              2,0 |            2,0 |
+| estrutura inicial de páginas e componentes  |              4,5 |            4,0 |
+| documentação do planejamento no README      |              2,5 |            2,0 |
+| configuração mínima e organização da equipe |              1,0 |            1,0 |
+| **Total**                                   |         **10,0** |        **9,0** |
