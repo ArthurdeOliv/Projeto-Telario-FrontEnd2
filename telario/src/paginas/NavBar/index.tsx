@@ -1,8 +1,8 @@
 const NavBar = () => {
     return (
-        <nav className="border border-danger p-3 m-1 rounded d-flex justify-content-center gap-4">
-            <h2 className="m-0">Catálogo</h2>
-            <h2 className="m-0">Perfil</h2>
+        <nav className="p-3 m-1 rounded d-flex justify-content-center gap-4">
+            <h3 className="m-0">CATÁLOGO</h3>
+            <h3 className="m-0">PERFIL</h3>
         </nav>
     )
 }

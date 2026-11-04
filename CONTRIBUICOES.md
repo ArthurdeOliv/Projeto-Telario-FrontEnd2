@@ -124,3 +124,6 @@
 - Criação dos cards de filmes e séries da lista pessoal com o botão de remoção.
 - Criação do componente BotaoRemover para remover filmes ou séries da lista salva no localStorage.
 - Implementação da lógica básica para remover filmes e séries da lista pessoal, atualizando o localStorage e a exibição na tela.
+
+### Commit de 04/11/2026
+- Mudança na estilização do cabeçalho e da barra de navegação da página.
