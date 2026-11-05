@@ -12,13 +12,11 @@ const CardFilme = (props: Props) => {
     <li className="col  p-2 d-flex flex-column h-100">
       <div className="w-100 h-100 rounded-3 overflow-hidden">
         <div className="poster-filme position-relative">
-          <Link to="/avaliar" className="d-block">
             <img
               src={`https://image.tmdb.org/t/p/w500/${filme.poster_path}`}
               alt={filme.title}
               className="w-100 h-100 object-fit-cover"
             />
-          </Link>
 
           <div className="position-absolute bottom-0 end-0 p-2 ">
             <BotaoEnviar filme={filme} />

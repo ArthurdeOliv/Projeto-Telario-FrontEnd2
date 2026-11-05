@@ -132,3 +132,7 @@
 
 ### Commit de 04/11/2026
 - Mudança na estilização do cabeçalho e da barra de navegação da página.
+
+### Commit de 05/11/2026
+- Atualização da barra de navegação usando NavLink para indicar visualmente a página atual quando o link está ativo.
+- Correção da implementação da rota para a página de avaliação, para que o usuário só acesse a página de avaliação depois de adicionar um filme ou série na lista pessoal.
