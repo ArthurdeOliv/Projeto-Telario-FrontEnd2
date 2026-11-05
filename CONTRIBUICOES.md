@@ -59,6 +59,9 @@
 - Implementando a navegacao entre paginas dos filmes e series tanto no catalogo quando no perfil para assim ter acesso a pagina avaliar temporaria
 - Adicionando ao README as funcionalidades ja implementadas no projeto
 
+### Commit de 05/11/2026
+- Ajustando a navegacao entre telas
+
 
 ## Nicolas Cardoso da Silva
 

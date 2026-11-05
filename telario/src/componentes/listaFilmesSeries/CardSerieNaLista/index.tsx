@@ -27,9 +27,6 @@ const CardSerieNaLista = (props: Props) => {
           <h5>{serie.name}</h5>
           <p>Nota TMDB: {serie.vote_average.toFixed(2)}</p>
         </div>
-        <Link to="/avaliar"  className="text-danger link-light text-decoration-none">
-          <p>Clique para fazer a sua avaliação!</p>
-        </Link>
       </div>
     </li>
   )
