@@ -1,8 +1,14 @@
+import { Link } from 'react-router-dom'
+
 const NavBar = () => {
     return (
         <nav className="p-3 m-1 rounded d-flex justify-content-center gap-4">
-            <h3 className="m-0">CATÁLOGO</h3>
-            <h3 className="m-0">PERFIL</h3>
+            <Link to="/" className="text-white text-decoration-none">
+                <p className="m-0">Catálogo</p>
+            </Link>
+            <Link to="/perfil" className="text-white text-decoration-none">
+                <p className="m-0">Perfil</p>
+            </Link>
         </nav>
     )
 }

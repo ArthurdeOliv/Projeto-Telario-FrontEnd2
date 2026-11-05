@@ -54,6 +54,10 @@
 - Adicionando o conteudo presente da antiga bibloteca no PerfiLocal
 - Atualizacao do diagrama UML no README
 
+### Commit de 31/10/2026
+- Implementando a navegacao entre paginas da NavBar usando Link
+
+
 
 ## Nicolas Cardoso da Silva
 
