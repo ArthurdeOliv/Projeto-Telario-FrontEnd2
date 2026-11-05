@@ -1,6 +1,5 @@
 import { useState } from "react"
 import Pesquisa from "../../componentes/Pesquisa"
-import Filtro from "../../componentes/Filtro"
 import ListaFilmes from "../../componentes/listaFilmesSeries/Catalogo"
 
 const Principal = () => {

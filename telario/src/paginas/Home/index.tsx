@@ -3,7 +3,6 @@ import Footer from "../Footer"
 import Principal from "../Principal"
 import NavBar from "../NavBar"
 import PerfilLocal from "../../componentes/PerfilLocal"
-import Avaliar from "../../componentes/Avaliar"
 
 const Home = () => {
 
