@@ -95,7 +95,12 @@ direction TB
 - API do TMDB
 
 ## Funcionalidades implementadas
-
+- Exibição de filmes e séries populares utilizando a API do TMDB
+- Busca de filmes e séries pelo nome, utilizando os endpoints de pesquisa do TMDB
+- Exibição de posters, títulos e notas disponibilizadas pela API
+- Possibilidade de adicionar filmes e séries à lista pessoal e remover títulos que já foram adicionados.
+- Utilização do localStorage para guardar os filmes e séries adicionados, mantendo os dados salvos no navegador
+- Navegação entre o catálogo e o perfil pela NavBar, assim como é possível acessar a página de avaliação clicando no pôster de qualquer filme ou série
 
 ## Instruções para instalar, executar, testar e gerar a versão de produção
 - Pré-requisito: Node.js e npm instalados e chave da api TMDB.

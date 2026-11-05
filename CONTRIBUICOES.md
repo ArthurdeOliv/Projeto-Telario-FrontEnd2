@@ -57,7 +57,7 @@
 ### Commit de 31/10/2026
 - Implementando a navegacao entre paginas da NavBar usando Link
 - Implementando a navegacao entre paginas dos filmes e series tanto no catalogo quando no perfil para assim ter acesso a pagina avaliar temporaria
-
+- Adicionando ao README as funcionalidades ja implementadas no projeto
 
 
 ## Nicolas Cardoso da Silva
