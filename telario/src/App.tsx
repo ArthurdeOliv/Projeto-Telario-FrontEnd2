@@ -4,6 +4,7 @@ import Header from './paginas/Header'
 import Footer from './paginas/Footer'
 import NavBar from './paginas/NavBar'
 import Principal from './paginas/Principal'
+import Avaliar from './componentes/Avaliar'
 
 function App() {
 
@@ -18,6 +19,7 @@ function App() {
                 <Routes>
                     <Route path="/" element={<Principal />} />
                     <Route path="/perfil" element={<PerfilLocal />} />
+                    <Route path="/avaliar" element={<Avaliar />} />
                 </Routes>
             </div>
 
