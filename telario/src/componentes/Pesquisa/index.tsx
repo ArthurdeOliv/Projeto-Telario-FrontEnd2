@@ -18,14 +18,22 @@ const Pesquisa = ({ buscarTitulo }: { buscarTitulo: (titulo: string) => void }) 
       }}
     >
      <div className="input-group input-group-lg">
-        <span className="input-group-text bg-black text-white border-secondary">
+
+        <button className="btn btn-outline-secondary bg-black" type="submit" >
           <Search />
-        </span>
-        <button className="btn btn-outline-secondary bg-black" type="submit">
-          Pesquisar
         </button>
+
+        <label
+          htmlFor="campo-pesquisa"
+          className="input-group-text bg-black text-white border-secondary"
+        >
+          Pesquisar
+        </label>
+
         <input 
+          id="campo-pesquisa"
           type="text" 
+          placeholder="Digite um titulo"
           className="form-control text-white bg-black border-secondary shadow-none"
           ref={campoPesquisa} 
         />

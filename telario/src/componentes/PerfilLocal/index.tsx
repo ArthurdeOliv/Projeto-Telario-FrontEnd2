@@ -53,7 +53,7 @@ const ExibirNaLista = () => {
 
 const PerfilLocal = () => {
   return (
-    <main className="border border-secondary p-2 m-2">
+    <main className="p-2 m-2">
       <h3>Perfil</h3>
 
       <div>

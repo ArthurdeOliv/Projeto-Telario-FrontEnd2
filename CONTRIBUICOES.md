@@ -66,6 +66,10 @@
 - Substituindo CardFilmeNaLista e CardSerieNaLista pelo CardTitulo
 - Unificando ListaFilmes e ListaSeries em um único componente ListaTitulos
 - Movendo Coluna, Header, Footer e NavBar de paginas para componentes
+- Agora NavBar é um componente do header
+- Adicionando Label e placeholder a pesquisa
+- Modificando o botao de pesquisa para a lupa inves de um botao de texto
+- Removendo bordas iniciais do projeto
 
 ## Nicolas Cardoso da Silva
 
