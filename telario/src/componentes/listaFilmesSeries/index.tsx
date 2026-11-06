@@ -1,31 +1,28 @@
 import type { Filme, Serie } from "../../modelo/tipos";
-import CardFilme from "./CardFilme";
-import CardSerie from "./CardSerie";
+import CardTitulo from "./CardTitulo";
 
-const ListaFilmes = ({ titulo, lista }: { titulo: string; lista: Filme[] }) => {
+interface Props {
+  titulo: string
+  filmes?: Filme[]
+  series?: Serie[]
+}
+
+const ListaTitulos = ({ titulo, filmes = [], series = [] }: Props) => {
   return (
     <div>
       <p>{titulo}</p>
-      {lista.map((filme) => (
+      {filmes.map((filme) => (
         <div key={filme.id} className="mb-2">
-          <CardFilme filme={filme} />
+          <CardTitulo filme={filme} />
         </div>
       ))}
-    </div>
-  );
-};
-
-const ListaSeries = ({ titulo, lista }: { titulo: string; lista: Serie[] }) => {
-  return (
-    <div >
-      <p>{titulo}</p>
-      {lista.map((serie) => (
+      {series.map((serie) => (
         <div key={serie.id} className="mb-2">
-          <CardSerie serie={serie} />
+          <CardTitulo serie={serie} />
         </div>
       ))}
     </div>
-  );
-};
+  )
+}
 
-export { ListaSeries, ListaFilmes };
+export default ListaTitulos

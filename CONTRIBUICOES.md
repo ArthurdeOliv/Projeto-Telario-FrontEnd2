@@ -61,7 +61,11 @@
 
 ### Commit de 05/11/2026
 - Ajustando a navegacao entre telas
-
+- Corrigindo erros de imports
+- Unificando CardFilme e CardSerie em um único componente CardTitulo
+- Substituindo CardFilmeNaLista e CardSerieNaLista pelo CardTitulo
+- Unificando ListaFilmes e ListaSeries em um único componente ListaTitulos
+- Movendo Coluna, Header, Footer e NavBar de paginas para componentes
 
 ## Nicolas Cardoso da Silva
 

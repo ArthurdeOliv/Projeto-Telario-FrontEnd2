@@ -1,7 +1,7 @@
-import type { Filme, Serie } from "../../modelo/tipos";
-import Coluna from "../../paginas/Coluna";
-import CardFilmeNaLista from "../listaFilmesSeries/CardFilmeNaLista";
-import CardSerieNaLista from "../listaFilmesSeries/CardSerieNaLista";
+import type { Filme, Serie } from "../../modelo/tipos"
+import Coluna from "../Coluna"
+import CardTitulo from "../listaFilmesSeries/CardTitulo"
+import BotaoRemover from "../BotaoRemover"
 
 const filmes: Filme[] = [
   {
@@ -38,17 +38,16 @@ const ExibirNaLista = () => {
     return <div>
       <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
         {objFilmes.map((filme) => (
-          <CardFilmeNaLista key={filme.id} filme={filme} />
+          <CardTitulo key={filme.id} filme={filme} acao={<BotaoRemover filme={filme} />}/>
         ))}
       </ul>
       <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
         {objSeries.map((serie) => (
-          <CardSerieNaLista key={serie.id} serie={serie} />
+          <CardTitulo key={serie.id} serie={serie} acao={<BotaoRemover serie={serie} />}/>
         ))}
       </ul>
     </div>
   }
-
 }
 
 

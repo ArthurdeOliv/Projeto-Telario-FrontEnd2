@@ -1,6 +1,6 @@
 import { useState } from "react"
 import Pesquisa from "../../componentes/Pesquisa"
-import ListaFilmes from "../../componentes/listaFilmesSeries/Catalogo"
+import Catalogo from "../../componentes/listaFilmesSeries/Catalogo"
 
 const Principal = () => {
   const [tituloBuscado, setTituloBuscado] = useState("")
@@ -11,7 +11,7 @@ const Principal = () => {
       <h4 className="pt-4 ps-3">
         Populares
       </h4>
-      <ListaFilmes tituloBuscado={tituloBuscado} />
+      <Catalogo tituloBuscado={tituloBuscado} />
     </main>
   )
 }

@@ -1,8 +1,8 @@
 import { Routes, Route } from 'react-router-dom'
 import PerfilLocal from './componentes/PerfilLocal'
-import Header from './paginas/Header'
-import Footer from './paginas/Footer'
-import NavBar from './paginas/NavBar'
+import Header from './componentes/Header'
+import Footer from './componentes/Footer'
+import NavBar from './componentes/NavBar'
 import Principal from './paginas/Principal'
 import Avaliar from './componentes/Avaliar'
 

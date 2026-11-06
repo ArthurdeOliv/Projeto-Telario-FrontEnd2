@@ -1,7 +1,7 @@
-import Header from "../Header"
-import Footer from "../Footer"
+import Header from "../../componentes/Header"
+import Footer from "../../componentes/Footer"
+import NavBar from "../../componentes/NavBar"
 import Principal from "../Principal"
-import NavBar from "../NavBar"
 import PerfilLocal from "../../componentes/PerfilLocal"
 
 const Home = () => {
