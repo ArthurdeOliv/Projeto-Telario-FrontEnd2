@@ -30,8 +30,8 @@ const series: Serie[] = [
 
 
 const ExibirNaLista = () => {
-  const filmes = localStorage.getItem('filmes')
-  const series = localStorage.getItem('series')
+  const filmes = localStorage.getItem('filmes') || "[]"
+  const series = localStorage.getItem('series') || "[]" 
   if (filmes !== null && series !== null) {
     const objFilmes: Filme[] = JSON.parse(filmes)
     const objSeries: Serie[] = JSON.parse(series)
