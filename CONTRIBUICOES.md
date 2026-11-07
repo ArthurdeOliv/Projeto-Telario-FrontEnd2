@@ -147,3 +147,8 @@
 ### Commit de 05/11/2026
 - Atualização da barra de navegação usando NavLink para indicar visualmente a página atual quando o link está ativo.
 - Correção da implementação da rota para a página de avaliação, para que o usuário só acesse a página de avaliação depois de adicionar um filme ou série na lista pessoal.
+
+### Commit de 06/11/2026
+- Rotas corrigidas.
+- Footer estilizado para fixar no final da página.
+- 
