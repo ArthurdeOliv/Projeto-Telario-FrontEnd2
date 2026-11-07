@@ -14,8 +14,8 @@ function App() {
                 <Header titulo="TELÁRIO" />
                 <Routes>
                     <Route index element={<Principal />} />
-                    <Route path="/perfil" element={<PerfilLocal />} />
-                    <Route path="/avaliar" element={<Avaliar />} />
+                    <Route path="perfil" element={<PerfilLocal />} />
+                    <Route path="avaliar" element={<Avaliar />} />
                     <Route path='*' element={<h2 className='p-4'>404 - Página não encontrada!</h2>}   />
                 </Routes>
             </div>
