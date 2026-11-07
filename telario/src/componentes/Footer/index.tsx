@@ -1,12 +1,13 @@
 import { Email, Instagram, Whatsapp } from "../Icones"
+import Linha from "../Linha"
 
 const Footer = () => {
   return (
     <footer className="bg-dark p-1 text-white ">
-      <p className="m-1">&copy; 2026 Telário - Todos os direitos reservados</p>
-      <p className="m-1"> <Whatsapp /> (48) 9876-5432 </p>
-      <p className="m-1"> <Email /> telario@gmail.com</p>
-      <p className="m-1"> <Instagram /> @telario.ofc</p>
+      <Linha texto=" © 2026 Telário - Todos os direitos reservados" />
+      <Linha icone={<Whatsapp />} texto="(48) 9876-5432" />
+      <Linha icone={<Email />} texto="telario@gmail.com" />
+      <Linha icone={<Instagram />} texto="@telario.ofc" />
     </footer>
   )
 }

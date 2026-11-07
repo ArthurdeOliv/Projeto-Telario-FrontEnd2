@@ -151,4 +151,6 @@
 ### Commit de 06/11/2026
 - Rotas corrigidas.
 - Footer estilizado para fixar no final da página.
-- 
+
+## Commit de 07/11/2026
+- Correção dos pontos apontados pelo professor na avaliação da entrega intermediária 2.

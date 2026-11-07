@@ -1,24 +1,12 @@
 import type { Filme, Serie } from "../../modelo/tipos"
 import { Plus } from "../Icones"
 
-const salvarFilme = (filme: Filme) => {
-  const filmesAtuais: Filme[] = JSON.parse(localStorage.getItem("filmes") || "[]");
+const salvar = <T extends Filme | Serie> (item: T, chave: "filmes" | "series") => {
+  const atuais = JSON.parse(localStorage.getItem(chave) || "[]") as T[]
+  const jaExiste = atuais.some((atual) => atual.id === item.id)
+  const novos = jaExiste ? atuais : [...atuais, item]
 
-  const jaExiste = filmesAtuais.some((f) => f.id === filme.id);
-
-  const novosFilmes = jaExiste ? filmesAtuais : [...filmesAtuais, filme];
-
-  localStorage.setItem("filmes", JSON.stringify(novosFilmes))
-}
-
-const salvarSerie = (serie: Serie) => {
-  const seriesAtuais: Serie[] = JSON.parse(localStorage.getItem("series") || "[]");
-
-  const jaExiste = seriesAtuais.some((s) => s.id === serie.id);
-
-  const novasSeries = jaExiste ? seriesAtuais : [...seriesAtuais, serie];
-
-  localStorage.setItem("series", JSON.stringify(novasSeries))
+  localStorage.setItem(chave, JSON.stringify(novos))
 }
 
 type Props = {
@@ -31,8 +19,8 @@ const BotaoEnviar = ({ filme, serie }: Props) => {
     <form
       onSubmit={(enviarForm) => {
         enviarForm.preventDefault()
-        if (filme) salvarFilme(filme)
-        if (serie) salvarSerie(serie)
+        if (filme) salvar(filme, "filmes")
+        else if (serie) salvar(serie, "series")
       }}
     >
       <button className= "rounded btn btn-dark border-secondary" type="submit" title="Adicionar à lista">
