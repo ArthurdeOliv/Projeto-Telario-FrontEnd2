@@ -71,6 +71,10 @@
 - Modificando o botao de pesquisa para a lupa inves de um botao de texto
 - Removendo bordas iniciais do projeto
 
+### Commit de 05/11/2026
+- Adicionando servicos, hooks e contextos para a estrutura do projeto
+- Atualizacao do diagrama UML no README
+
 ## Nicolas Cardoso da Silva
 
 ### Commit de 20/10/2026

@@ -45,24 +45,79 @@ Também teremos os scripts dev, build, test, lint e format no package.json, para
 ```mermaid
 classDiagram
 direction TB
-    class App
-    class Home
-    class Header
-    class NavBar
-    class Footer
-    class Principal
-    class Catalogo
-    class Pesquisa
-    class Filtro
-    class Coluna
-    class ListaFilmes
-    class ListaSeries
-    class CardFilme
-    class CardSerie
-    class PerfilLocal
-    class Avaliar
-    class DetalhesFilme
-    class FormularioAvaliar
+
+    class App {
+        <<componente>>
+    }
+    class Home {
+        <<componente>>
+    }
+    class Header {
+        <<componente>>
+    }
+    class NavBar {
+        <<componente>>
+    }
+    class Footer {
+        <<componente>>
+    }
+    class Principal {
+        <<componente>>
+    }
+    class Catalogo {
+        <<componente>>
+    }
+    class Pesquisa {
+        <<componente>>
+    }
+    class Coluna {
+        <<componente>>
+    }
+    class ListaFilmes {
+        <<componente>>
+    }
+    class ListaSeries {
+        <<componente>>
+    }
+    class CardFilme {
+        <<componente>>
+    }
+    class CardSerie {
+        <<componente>>
+    }
+    class PerfilLocal {
+        <<componente>>
+    }
+    class Avaliar {
+        <<componente>>
+    }
+    class DetalhesFilme {
+        <<componente>>
+    }
+    class FormularioAvaliar {
+        <<componente>>
+    }
+
+    class tmdb {
+        <<servico>>
+    }
+    class Armazenamento {
+        <<servico>>
+    }
+
+    class useTitulos {
+        <<hook>>
+    }
+    class useTitulos {
+        <<hook>>
+    }
+
+    class TitulosContext {
+        <<contexto>>
+    }
+    class TitulosProvider {
+        <<contexto>>
+    }
 
     App --> Home
     Home *-- Header
@@ -73,7 +128,6 @@ direction TB
     Home --> Avaliar
     Principal *-- Catalogo
     Principal *-- Pesquisa
-    Principal *-- Filtro
     PerfilLocal *-- Coluna
     Coluna *-- ListaFilmes
     Coluna *-- ListaSeries
@@ -81,8 +135,19 @@ direction TB
     ListaSeries *-- CardSerie
     Avaliar *-- DetalhesFilme
     Avaliar *-- FormularioAvaliar
-```
 
+    Principal ..> useTitulos
+    useTitulos ..> tmdb
+
+    PerfilLocal ..> useTitulos
+    Avaliar ..> useTitulos
+
+    useTitulos ..> TitulosContext
+    App ..> TitulosProvider
+    TitulosProvider ..> TitulosContext
+    TitulosProvider ..> Armazenamento
+    ```
+    
 ## Tecnologias utilizadas
 - React e TypeScript
 - React Icons
