@@ -6,14 +6,16 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Arthur de Oliveira e Nicolas Cardoso da Silva  
 **Repositório:** `fe2-2026-2-projeto-equipe-8`  
 **Projeto:** Telário  
-**Nota provisória:** 7,8
+**Nota provisória:** 7,4
 
 | etapa         | commit    | data       | entrega    | peso |      nota |
 | ------------- | --------- | ---------- | ---------- | ---: | --------: |
 | proposta      | `1faf1c9` | 14/10/2026 | 22/10/2026 |    — | corrigida |
 | entrega 1     | `589247d` | 25/10/2026 | 23/10/2026 |  7,5 |       9,0 |
 | recuperação 1 | `a9b50fd` | 01/11/2026 | 26/10/2026 |  7,5 |       9,0 |
-| entrega 2     | `3c9fc15` | 01/11/2026 | 31/10/2026 |  7,5 |       6,5 |
+| entrega 2     | `3c9fc15` | 01/11/2026 | 01/11/2026 |  7,5 |       6,5 |
+| recuperação 2 | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       8,5 |
+| entrega 3     | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       4,7 |
 
 ## Proposta
 
@@ -46,7 +48,7 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Prazo da entrega:** 25/10/2026  
 **Data da entrega:** 23/10/2026  
 **Commit avaliado:** `589247d`  
-**Nota:** 9,0
+**Nota:** 8,5
 
 ### Rubrica aplicada
 
@@ -93,14 +95,14 @@ O README padrão foi removido, `strict` e `CONTRIBUICOES.md` estão presentes, e
 
 ### Rubrica aplicada
 
-| critério                                  | pontos possíveis | pontos obtidos |
-| ----------------------------------------- | ---------------: | -------------: |
-| telas principais previstas na proposta    |              4,0 |            2,0 |
-| navegação entre as telas                  |              1,5 |            1,5 |
-| componentização da interface              |              1,5 |            1,0 |
-| estilo com biblioteca e responsividade    |              1,5 |            1,0 |
-| README e `CONTRIBUICOES.md`               |              1,5 |            1,0 |
-| **Total**                                 |         **10,0** |        **6,5** |
+| critério                               | pontos possíveis | pontos obtidos |
+| -------------------------------------- | ---------------: | -------------: |
+| telas principais previstas na proposta |              4,0 |            2,0 |
+| navegação entre as telas               |              1,5 |            1,5 |
+| componentização da interface           |              1,5 |            1,0 |
+| estilo com biblioteca e responsividade |              1,5 |            1,0 |
+| README e `CONTRIBUICOES.md`            |              1,5 |            1,0 |
+| **Total**                              |         **10,0** |        **6,5** |
 
 ### Requisitos da etapa
 
@@ -127,3 +129,61 @@ O README padrão foi removido, `strict` e `CONTRIBUICOES.md` estão presentes, e
   - Os itens de `NavBar` são títulos `h2`; use links ou botões.
   - `NavBar` é um componente de `Header`.
   - O campo de `Pesquisa` não tem rótulo nem `placeholder`.
+
+### Recuperação 2
+
+**Prazo da recuperação:** 08/11/2026
+**Data da entrega recuperação:** 08/11/2026
+**Issue:** [#2 — Recuperação da Entrega 2](https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-8/issues/2)
+**Commit avaliado:** `2e261c0`
+**Nota:** 8,5
+
+
+| critério                               | pontos possíveis | pontos obtidos |
+| -------------------------------------- | ---------------: | -------------: |
+| telas principais previstas na proposta |              4,0 |            3,0 |
+| navegação entre as telas               |              1,5 |            1,5 |
+| componentização da interface           |              1,5 |            1,5 |
+| estilo com biblioteca e responsividade |              1,5 |            1,5 |
+| README e `CONTRIBUICOES.md`            |              1,5 |            1,0 |
+| **Total**                              |         **10,0** |        **8,5** |
+
+### Comentários
+
+- A recuperação corrigiu rotas, navegação, cards, listas, grades, documentação e responsividade, mas manteve a persistência dentro do componente `BotaoEnviar` e as requisições dentro de `Catalogo`, sem a separação em serviço ou hook indicada na issue.
+- Separar a persistência da interface, extraindo-a para um serviço reutilizável.
+- Separar as requisições do componente `Catalogo`, usando um serviço ou componente apropriado.
+- Completar as telas principais que ainda permaneceram parciais e atualizar a documentação da etapa.
+
+## Entrega 3
+
+**Prazo da entrega:** 08/11/2026
+**Commit avaliado:** `2e261c0`
+**Nota:** 4,8
+
+E3 integrou a TMDB para catálogo e pesquisa, além de listas e navegação; detalhes, avaliações, status, feedbacks e atualização imediata das listas permaneceram incompletos.
+
+### Rubrica aplicada
+
+| critério                                                             | pontos possíveis | pontos obtidos |
+| -------------------------------------------------------------------- | ---------------: | -------------: |
+| funcionalidades principais da modalidade implementadas e funcionando |              3,0 |            1,7 |
+| roteamento e navegação entre páginas                                 |              2,0 |            1,6 |
+| gerenciamento de estado local e via contexto                         |              2,5 |            1,0 |
+| hooks personalizados                                                 |              2,0 |            0,0 |
+| README e `CONTRIBUICOES.md`                                          |              0,5 |            0,4 |
+| **Total**                                                            |         **10,0** |        **4,7** |
+
+
+### Conferência das contribuições
+
+Não há seção de E3 em `CONTRIBUICOES.md`. O commit `2e261c0` altera somente o README; a implementação de catálogo, listas e navegação está em commits anteriores, sem descrição das contribuições da etapa.
+
+### Pontos a corrigir
+
+- E3 integrou a TMDB para catálogo e pesquisa, mas não possui hook personalizado nem Context API. A tela de avaliação não altera estado, os detalhes não são dinâmicos e as listas não são atualizadas imediatamente após inclusão ou remoção.
+- Criar a rota dinâmica e a tela de detalhes de filmes e séries.
+- Implementar Context API e hooks personalizados para listas, perfil e avaliações.
+- Fazer a avaliação alterar estado, persistir nota, status e resenha e atualizar as listas imediatamente.
+- Adicionar estados visuais de carregamento e erro nas telas que consomem dados.
+- Registrar os commits e as contribuições individuais da E3.
