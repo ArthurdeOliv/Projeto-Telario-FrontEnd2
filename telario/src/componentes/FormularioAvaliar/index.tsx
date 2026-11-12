@@ -1,5 +1,5 @@
 const FormularioAvaliar = () => {
-    const notas = [1, 2, 3, 4, 5]
+    const notas = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     const status = ["Quero assistir", "Assistindo", "Visto"]
 
     return (

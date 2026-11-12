@@ -161,3 +161,7 @@
 
 ### Commit de 07/11/2026
 - Correção dos pontos apontados pelo professor na avaliação da entrega intermediária 2.
+
+### Commit de 12/11/2026
+- Adição do tratamento de erro na busca de filmes e séries na API TMDB, exibidindo mensagem no catálogo quando a requisição falha.
+- Exibição do título, sinopse e pôster do item selecionado na tela de avaliação.

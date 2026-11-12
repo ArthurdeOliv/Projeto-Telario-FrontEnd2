@@ -8,14 +8,30 @@ import { listarTitulos } from "../../../servicos/tmdb"
 const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
   const [filmes, setFilmes] = useState<Filme[]>([])
   const [series, setSeries] = useState<Serie[]>([])
+  const [erro, setErro] = useState("")
 
   useEffect(() => {
-    listarTitulos<Filme>("movie", tituloBuscado).then(setFilmes)
-    listarTitulos<Serie>("tv", tituloBuscado).then(setSeries)
+    const carregarTitulos = async () => {
+      try {
+        setErro("")
+        const [filmesEncontrados, seriesEncontradas] = await Promise.all([
+          listarTitulos<Filme>("movie", tituloBuscado),
+          listarTitulos<Serie>("tv", tituloBuscado),
+        ])
+
+        setFilmes(filmesEncontrados)
+        setSeries(seriesEncontradas)
+      } catch {
+        setErro("Não foi possível carregar os títulos. Tente novamente.")
+      }
+    }
+
+    carregarTitulos()
   }, [tituloBuscado])
 
   return (
     <div className="">
+      {erro && <p role="alert">{erro}</p>}
       <Grade
         card={filmes.map((filme) => (
           <CardTitulo key={filme.id} filme={filme} acao={<BotaoEnviar filme={filme} />}/>
