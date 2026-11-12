@@ -79,6 +79,7 @@
 - Unindo removerfilme e removerserie em uma funcao removertitulo
 
 ### Commit de 12/11/2026
+- Corrigindo erro no Readme
 
 ## Nicolas Cardoso da Silva
 
