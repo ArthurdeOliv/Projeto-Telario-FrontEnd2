@@ -146,7 +146,8 @@ direction TB
     App ..> TitulosProvider
     TitulosProvider ..> TitulosContext
     TitulosProvider ..> Armazenamento
-    ```
+
+```
     
 ## Tecnologias utilizadas
 - React e TypeScript
