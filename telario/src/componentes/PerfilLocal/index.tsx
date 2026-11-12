@@ -2,6 +2,7 @@ import type { Filme, Serie } from "../../modelo/tipos"
 import Coluna from "../Coluna"
 import CardTitulo from "../listaFilmesSeries/CardTitulo"
 import BotaoRemover from "../BotaoRemover"
+import { listarSalvos } from "../../servicos/armazenamento"
 
 const filmes: Filme[] = [
   {
@@ -30,24 +31,23 @@ const series: Serie[] = [
 
 
 const ExibirNaLista = () => {
-  const filmes = localStorage.getItem('filmes') || "[]"
-  const series = localStorage.getItem('series') || "[]" 
-  if (filmes !== null && series !== null) {
-    const objFilmes: Filme[] = JSON.parse(filmes)
-    const objSeries: Serie[] = JSON.parse(series)
-    return <div>
+  const filmesSalvos = listarSalvos<Filme>("filmes")
+  const seriesSalvas = listarSalvos<Serie>("series")
+
+  return (
+    <div>
       <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
-        {objFilmes.map((filme) => (
+        {filmesSalvos.map((filme) => (
           <CardTitulo key={filme.id} filme={filme} acao={<BotaoRemover filme={filme} />}/>
         ))}
       </ul>
       <ul className="row row-cols-2 row-cols-sm-3 row-cols-md-4 row-cols-lg-5 g-3 list-unstyled w-100 m-0 p-0 mb-4">
-        {objSeries.map((serie) => (
+        {seriesSalvas.map((serie) => (
           <CardTitulo key={serie.id} serie={serie} acao={<BotaoRemover serie={serie} />}/>
         ))}
       </ul>
     </div>
-  }
+  )
 }
 
 

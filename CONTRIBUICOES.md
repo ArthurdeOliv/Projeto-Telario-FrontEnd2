@@ -74,6 +74,9 @@
 ### Commit de 05/11/2026
 - Adicionando servicos, hooks e contextos para a estrutura do projeto
 - Atualizacao do diagrama UML no README
+- Adicao do servico tmdb para que inves de o componente trabalhe diretamente com a api, o servico faz esse papel e o componente apenas o chama
+- Adicao do servico armazenamento para que o localstorage seja trabalhado nele e nao diretamente nos botoes
+- Unindo removerfilme e removerserie em uma funcao removertitulo
 
 ## Nicolas Cardoso da Silva
 
@@ -156,5 +159,5 @@
 - Rotas corrigidas.
 - Footer estilizado para fixar no final da página.
 
-## Commit de 07/11/2026
+### Commit de 07/11/2026
 - Correção dos pontos apontados pelo professor na avaliação da entrega intermediária 2.
