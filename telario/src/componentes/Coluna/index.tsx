@@ -1,23 +1,31 @@
-import ListaTitulos from "../listaFilmesSeries"
 import type { Filme, Serie, Status } from "../../modelo/tipos"
+import BotaoRemover from "../BotaoRemover"
+import CardTitulo from "../CardTitulo"
 
 interface ColunaProps {
   tamanho?: number
   titulo: Status
   filmes: Filme[]
   series: Serie[]
+  aoRemover: () => void
 }
 
-const Coluna = ({ tamanho, titulo, filmes, series }: ColunaProps) => {
+const Coluna = ({ tamanho, titulo, filmes, series, aoRemover }: ColunaProps) => {
   const listaFilmes = filmes.filter((filme) => filme.status === titulo)
   const listaSeries = series.filter((serie) => serie.status === titulo)
 
   return (
-    <div className={`col${tamanho ? `-${tamanho}` : ""}`}>
+    <div className={`col-12 col-lg${tamanho ? `-${tamanho}` : ""}`}>
       <div className="p-2 m-2">
         <h4>{titulo}</h4>
-        <ListaTitulos titulo="Filmes" filmes={listaFilmes} />
-        <ListaTitulos titulo="Séries" series={listaSeries} />
+        <ul className="row row-cols-2 g-3 list-unstyled m-0 p-0">
+          {listaFilmes.map((filme) => (
+            <CardTitulo key={filme.id} filme={filme} acao={<BotaoRemover filme={filme} aoRemover={aoRemover} />} />
+          ))}
+          {listaSeries.map((serie) => (
+            <CardTitulo key={serie.id} serie={serie} acao={<BotaoRemover serie={serie} aoRemover={aoRemover} />} />
+          ))}
+        </ul>
       </div>
     </div>
   )

@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react"
-import type { Filme, Serie } from "../../../modelo/tipos"
-import Grade from "../../Grade"
+import type { Filme, Serie } from "../../modelo/tipos"
+import Grade from "../Grade"
 import CardTitulo from "../CardTitulo"
-import BotaoEnviar from "../../BotaoEnviar"
-import { listarTitulos } from "../../../servicos/tmdb"
+import BotaoEnviar from "../BotaoEnviar"
+import { listarTitulos } from "../../servicos/tmdb"
 
 const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
   const [filmes, setFilmes] = useState<Filme[]>([])

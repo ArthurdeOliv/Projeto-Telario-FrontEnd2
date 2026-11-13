@@ -5,7 +5,8 @@ type Filme = {
     vote_average: number,
     release_date: string,
     poster_path: string,
-    status?: Status
+    status?: Status,
+    notaUsuario?: number
 }
 
 type Serie = {
@@ -16,9 +17,12 @@ type Serie = {
     vote_average: number,
     first_air_date: string,
     status?: Status,
-    episodios?: number
+    episodios?: number,
+    notaUsuario?: number
 }
 
 type Status = "Quero assistir" | "Assistindo" | "Visto"
 
-export {type Filme, type Serie, type Status}
+const listaStatus: Status[] = ["Quero assistir", "Assistindo", "Visto"]
+
+export { listaStatus, type Filme, type Serie, type Status }

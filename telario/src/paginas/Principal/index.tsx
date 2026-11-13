@@ -1,6 +1,6 @@
 import { useState } from "react"
 import Pesquisa from "../../componentes/Pesquisa"
-import Catalogo from "../../componentes/listaFilmesSeries/Catalogo"
+import Catalogo from "../../componentes/Catalogo"
 
 const Principal = () => {
   const [tituloBuscado, setTituloBuscado] = useState("")

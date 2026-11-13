@@ -12,8 +12,8 @@ const BotaoEnviar = ({ filme, serie }: Props) => {
     <form
       onSubmit={(enviarForm) => {
         enviarForm.preventDefault()
-        if (filme) salvarTitulo(filme, "filmes")
-        else if (serie) salvarTitulo(serie, "series")
+        if (filme) salvarTitulo({ ...filme, status: "Quero assistir" }, "filmes")
+        else if (serie) salvarTitulo({ ...serie, status: "Quero assistir" }, "series")
       }}
     >
       <button className= "rounded btn btn-dark border-secondary" type="submit" title="Adicionar à lista">

@@ -11,7 +11,7 @@ const Avaliar = () => {
         <main className="p-2 m-2">
             <h3 className="pb-3 ps-2" >Avaliar</h3>
             <DetalhesFilme titulo={titulo} />
-            <FormularioAvaliar />
+            {titulo && <FormularioAvaliar titulo={titulo} />}
         </main>
     )
 }

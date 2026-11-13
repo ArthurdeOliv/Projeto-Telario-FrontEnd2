@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import type { Filme, Serie } from "../../../modelo/tipos"
+import type { Filme, Serie } from "../../modelo/tipos.ts"
 import type { ReactNode } from "react"
 
 interface Props {
@@ -30,6 +30,7 @@ const CardTitulo = ({ filme, serie, acao }: Props) => {
         <div className="info">
           <h5>{titulo}</h5>
           <p>Nota TMDB: {item.vote_average.toFixed(2)}</p>
+          {item.notaUsuario && <p>Sua nota: {item.notaUsuario}</p>}
         </div>
       </div>
     </li>

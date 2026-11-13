@@ -80,6 +80,15 @@
 
 ### Commit de 12/11/2026
 - Corrigindo erro no Readme
+- Adicionando aos tipos um campo para guardar a nota digitada do usuario
+- Criando o formulario de avaliacao com nota, status e botao salvar
+- Fazendo o PerfilLocal atualizar as listas na hora quando um titulo é removido
+- Colocando os cards com botao de remover dentro das colunas do perfil
+- Fazendo a pagina de avaliar mostrar o formulario funcional
+- Tirando os exemplos de filmes e séries do PerfilLocal 
+- Movendo CardTitulo e Catalogo para componentes
+- Removendo o componente ListaTitulos que deixou de ser usado
+- CardTitulo agora exibi a nota do usuario
 
 ## Nicolas Cardoso da Silva
 

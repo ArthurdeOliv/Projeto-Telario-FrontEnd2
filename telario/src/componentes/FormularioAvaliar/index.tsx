@@ -1,22 +1,49 @@
-const FormularioAvaliar = () => {
-    const notas = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-    const status = ["Quero assistir", "Assistindo", "Visto"]
+import { useState } from "react"
+import { listaStatus, type Filme, type Serie, type Status } from "../../modelo/tipos"
+import { listarSalvos, removerTitulo, salvarTitulo } from "../../servicos/armazenamento"
+
+const notas = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+const classeDoBotao = (selecionado: boolean) =>
+    `btn ${selecionado ? "btn-light" : "btn-outline-light"}`
+
+const FormularioAvaliar = ({ titulo }: { titulo: Filme | Serie }) => {
+    const chave = "title" in titulo ? "filmes" : "series"
+    const salvo = listarSalvos(chave).find((item) => item.id === titulo.id)
+
+    const [nota, setNota] = useState(salvo?.notaUsuario)
+    const [status, setStatus] = useState<Status>(salvo?.status ?? "Quero assistir")
+    const [salvou, setSalvou] = useState(false)
+
+    const salvar = () => {
+        const avaliado = { ...titulo, notaUsuario: nota, status }
+        removerTitulo(avaliado, chave)
+        salvarTitulo(avaliado, chave)
+        setSalvou(true)
+    }
 
     return (
-        <div className="">
+        <div>
             <p>Sua nota:</p>
-            <div className="d-flex gap-2 mb-3">
-                {notas.map((nota) => {
-                    return <button key={nota} type="button" className="btn btn-outline-light">{nota}</button>
-                })}
+            <div className="d-flex flex-wrap gap-2 mb-3">
+                {notas.map((valor) => (
+                    <button key={valor} className={classeDoBotao(valor === nota)} onClick={() => setNota(valor)}>
+                        {valor}
+                    </button>
+                ))}
             </div>
-            
+
             <p>Status:</p>
-            <div className="d-flex gap-2 mb-3">
-                {status.map((item) => {
-                    return <button key={item} type="button" className="btn btn-outline-light">{item}</button>
-                })}
+            <div className="d-flex flex-wrap gap-2 mb-3">
+                {listaStatus.map((item) => (
+                    <button key={item} className={classeDoBotao(item === status)} onClick={() => setStatus(item)}>
+                        {item}
+                    </button>
+                ))}
             </div>
+
+            <button className="btn" onClick={salvar}>Salvar avaliação</button>
+            {salvou && <p className="pt-3 text-success" role="status">Avaliação salva! Veja no seu perfil.</p>}
         </div>
     )
 }
