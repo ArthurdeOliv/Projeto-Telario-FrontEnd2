@@ -1,19 +1,17 @@
-import { useState } from "react"
-import Pesquisa from "../../componentes/Pesquisa"
-import Catalogo from "../../componentes/Catalogo"
+import { useState } from "react";
+import Pesquisa from "../../componentes/Pesquisa";
+import Catalogo from "../../componentes/Catalogo";
 
 const Principal = () => {
-  const [tituloBuscado, setTituloBuscado] = useState("")
+  const [tituloBuscado, setTituloBuscado] = useState("");
 
   return (
     <main className="h-100 p-2 m-2">
       <Pesquisa buscarTitulo={setTituloBuscado} />
-      <h4 className="pt-4 ps-3">
-        Populares
-      </h4>
+      <h4 className="pt-4 ps-3">Populares</h4>
       <Catalogo tituloBuscado={tituloBuscado} />
     </main>
-  )
-}
+  );
+};
 
-export default Principal
+export default Principal;

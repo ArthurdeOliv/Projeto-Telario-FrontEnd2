@@ -1,16 +1,9 @@
-import { useState } from "react"
-import { listaStatus, type Filme, type Serie } from "../../modelo/tipos"
-import { listarSalvos } from "../../servicos/armazenamento"
-import Coluna from "../Coluna"
+import { listaStatus } from "../../modelo/tipos";
+import useTitulos from "../../hooks/useTitulos";
+import Coluna from "../Coluna";
 
 const PerfilLocal = () => {
-  const [filmes, setFilmes] = useState(() => listarSalvos<Filme>("filmes"))
-  const [series, setSeries] = useState(() => listarSalvos<Serie>("series"))
-
-  const atualizarListas = () => {
-    setFilmes(listarSalvos<Filme>("filmes"))
-    setSeries(listarSalvos<Serie>("series"))
-  }
+  const { filmes, series } = useTitulos();
 
   return (
     <main className="p-2 m-2">
@@ -24,12 +17,11 @@ const PerfilLocal = () => {
             titulo={status}
             filmes={filmes}
             series={series}
-            aoRemover={atualizarListas}
           />
         ))}
       </div>
     </main>
-  )
-}
+  );
+};
 
-export default PerfilLocal
+export default PerfilLocal;

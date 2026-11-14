@@ -1,5 +1,5 @@
-import { Email, Instagram, Whatsapp } from "../Icones"
-import Linha from "../Linha"
+import { Email, Instagram, Whatsapp } from "../Icones";
+import Linha from "../Linha";
 
 const Footer = () => {
   return (
@@ -9,7 +9,7 @@ const Footer = () => {
       <Linha icone={<Email />} texto="telario@gmail.com" />
       <Linha icone={<Instagram />} texto="@telario.ofc" />
     </footer>
-  )
-}
+  );
+};
 
-export default Footer
+export default Footer;

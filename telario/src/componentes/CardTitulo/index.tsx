@@ -1,18 +1,18 @@
-import { Link } from "react-router-dom"
-import type { Filme, Serie } from "../../modelo/tipos.ts"
-import type { ReactNode } from "react"
+import { Link } from "react-router-dom";
+import type { Filme, Serie } from "../../modelo/tipos.ts";
+import type { ReactNode } from "react";
 
 interface Props {
-  filme?: Filme
-  serie?: Serie
-  acao?: ReactNode
+  filme?: Filme;
+  serie?: Serie;
+  acao?: ReactNode;
 }
 
 const CardTitulo = ({ filme, serie, acao }: Props) => {
-  const item = filme ?? serie
-  if (!item) return null
+  const item = filme ?? serie;
+  if (!item) return null;
 
-  const titulo = filme?.title ?? serie?.name ?? ""
+  const titulo = filme?.title ?? serie?.name ?? "";
 
   return (
     <li className="col p-2 d-flex flex-column h-100">
@@ -34,7 +34,7 @@ const CardTitulo = ({ filme, serie, acao }: Props) => {
         </div>
       </div>
     </li>
-  )
-}
+  );
+};
 
-export default CardTitulo
+export default CardTitulo;

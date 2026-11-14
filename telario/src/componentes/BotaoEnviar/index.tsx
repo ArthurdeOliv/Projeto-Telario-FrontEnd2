@@ -1,25 +1,31 @@
-import type { Filme, Serie } from "../../modelo/tipos"
-import { Plus } from "../Icones"
-import { salvarTitulo } from "../../servicos/armazenamento"
+import type { Filme, Serie } from "../../modelo/tipos";
+import { Plus } from "../Icones";
+import useTitulos from "../../hooks/useTitulos";
 
 type Props = {
-  filme?: Filme
-  serie?: Serie
-}
+  filme?: Filme;
+  serie?: Serie;
+};
 
 const BotaoEnviar = ({ filme, serie }: Props) => {
+  const { adicionarFilme, adicionarSerie } = useTitulos();
+
   return (
     <form
       onSubmit={(enviarForm) => {
-        enviarForm.preventDefault()
-        if (filme) salvarTitulo({ ...filme, status: "Quero assistir" }, "filmes")
-        else if (serie) salvarTitulo({ ...serie, status: "Quero assistir" }, "series")
+        enviarForm.preventDefault();
+        if (filme) adicionarFilme(filme);
+        else if (serie) adicionarSerie(serie);
       }}
     >
-      <button className= "rounded btn btn-dark border-secondary" type="submit" title="Adicionar à lista">
-        <Plus/>
+      <button
+        className="rounded btn btn-dark border-secondary"
+        type="submit"
+        title="Adicionar à lista"
+      >
+        <Plus />
       </button>
     </form>
-  )
-}
-export default BotaoEnviar
+  );
+};
+export default BotaoEnviar;

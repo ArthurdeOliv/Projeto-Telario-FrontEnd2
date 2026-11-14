@@ -1,5 +1,5 @@
-import { Movie } from "../Icones"
-import NavBar from "../NavBar"
+import { Movie } from "../Icones";
+import NavBar from "../NavBar";
 
 const Header = ({ titulo }: { titulo: string }) => {
   return (
@@ -10,7 +10,7 @@ const Header = ({ titulo }: { titulo: string }) => {
       </h3>
       <NavBar />
     </header>
-  )
-}
+  );
+};
 
-export default Header
+export default Header;

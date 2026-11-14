@@ -1,25 +1,28 @@
-import { Search } from "../Icones"
-import { useRef } from "react"
+import { Search } from "../Icones";
+import { useRef } from "react";
 
-const Pesquisa = ({ buscarTitulo }: { buscarTitulo: (titulo: string) => void }) => {
-  const campoPesquisa = useRef<HTMLInputElement>(null)
+const Pesquisa = ({
+  buscarTitulo,
+}: {
+  buscarTitulo: (titulo: string) => void;
+}) => {
+  const campoPesquisa = useRef<HTMLInputElement>(null);
 
   return (
     <form
       className="m-1"
       onSubmit={(enviarForm) => {
-        enviarForm.preventDefault()
+        enviarForm.preventDefault();
 
         if (campoPesquisa.current != null) {
-          buscarTitulo(campoPesquisa.current.value)
+          buscarTitulo(campoPesquisa.current.value);
         } else {
-          buscarTitulo("")
+          buscarTitulo("");
         }
       }}
     >
-     <div className="input-group input-group-lg">
-
-        <button className="btn btn-outline-secondary bg-black" type="submit" >
+      <div className="input-group input-group-lg">
+        <button className="btn btn-outline-secondary bg-black" type="submit">
           <Search />
         </button>
 
@@ -30,16 +33,16 @@ const Pesquisa = ({ buscarTitulo }: { buscarTitulo: (titulo: string) => void }) 
           Pesquisar
         </label>
 
-        <input 
+        <input
           id="campo-pesquisa"
-          type="text" 
+          type="text"
           placeholder="Digite um titulo"
           className="form-control text-white bg-black border-secondary shadow-none"
-          ref={campoPesquisa} 
+          ref={campoPesquisa}
         />
       </div>
     </form>
-  )
-}
+  );
+};
 
-export default Pesquisa
+export default Pesquisa;

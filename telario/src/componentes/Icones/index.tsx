@@ -7,40 +7,50 @@ import { MdMovieFilter } from "react-icons/md";
 import { IoLibraryOutline } from "react-icons/io5";
 import { FaPlus } from "react-icons/fa";
 import { FaMinus } from "react-icons/fa";
-const Library = () =>{
-    return <IoLibraryOutline />
-}
+const Library = () => {
+  return <IoLibraryOutline />;
+};
 
 const Movie = () => {
-    return <MdMovieFilter />    
-}
+  return <MdMovieFilter />;
+};
 
-const Filter =  () =>{
-    return <BsFilterLeft size="1.8rem" />
-}
+const Filter = () => {
+  return <BsFilterLeft size="1.8rem" />;
+};
 
 const Search = () => {
-    return <FaSearch />
-}
+  return <FaSearch />;
+};
 
 const Instagram = () => {
-    return <FaInstagram />
-}
+  return <FaInstagram />;
+};
 
-const Email = () =>{
-    return <MdEmail />
-}
+const Email = () => {
+  return <MdEmail />;
+};
 
-const Whatsapp = () =>{
-    return <FaWhatsapp />
-}
+const Whatsapp = () => {
+  return <FaWhatsapp />;
+};
 
-const Plus = () =>{
-    return <FaPlus />
-}
+const Plus = () => {
+  return <FaPlus />;
+};
 
 const Minus = () => {
-    return <FaMinus />
-}
+  return <FaMinus />;
+};
 
-export {Whatsapp, Email, Instagram, Search, Filter, Movie, Library, Plus, Minus}
+export {
+  Whatsapp,
+  Email,
+  Instagram,
+  Search,
+  Filter,
+  Movie,
+  Library,
+  Plus,
+  Minus,
+};
