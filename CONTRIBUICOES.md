@@ -177,3 +177,8 @@
 ### Commit de 12/11/2026
 - Adição do tratamento de erro na busca de filmes e séries na API TMDB, exibidindo mensagem no catálogo quando a requisição falha.
 - Exibição do título, sinopse e pôster do item selecionado na tela de avaliação.
+
+### Commit de 14/11/2026
+- Adição e implementação dos hooks personalizados e contextos para gerenciar o estado do catálogo e da lista pessoal de filmes e séries.
+- Estilização da página avaliar.
+- Mudança na estética do footer.
