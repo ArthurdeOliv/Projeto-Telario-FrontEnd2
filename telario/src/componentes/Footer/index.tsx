@@ -3,7 +3,7 @@ import Linha from "../Linha";
 
 const Footer = () => {
   return (
-    <footer className="bg-dark p-1 text-white ">
+    <footer className="bg-black p-1 text-light border border-dark">
       <Linha texto=" © 2026 Telário - Todos os direitos reservados" />
       <Linha icone={<Whatsapp />} texto="(48) 9876-5432" />
       <Linha icone={<Email />} texto="telario@gmail.com" />
