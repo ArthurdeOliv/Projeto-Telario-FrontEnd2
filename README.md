@@ -48,9 +48,6 @@ direction TB
     class App {
         <<componente>>
     }
-    class Home {
-        <<componente>>
-    }
     class Header {
         <<componente>>
     }
@@ -58,6 +55,12 @@ direction TB
         <<componente>>
     }
     class Footer {
+        <<componente>>
+    }
+    class Linha {
+        <<componente>>
+    }
+    class Icones {
         <<componente>>
     }
     class Principal {
@@ -69,22 +72,22 @@ direction TB
     class Pesquisa {
         <<componente>>
     }
-    class Coluna {
+    class Grade {
         <<componente>>
     }
-    class ListaFilmes {
+    class CardTitulo {
         <<componente>>
     }
-    class ListaSeries {
+    class BotaoEnviar {
         <<componente>>
     }
-    class CardFilme {
-        <<componente>>
-    }
-    class CardSerie {
+    class BotaoRemover {
         <<componente>>
     }
     class PerfilLocal {
+        <<componente>>
+    }
+    class Coluna {
         <<componente>>
     }
     class Avaliar {
@@ -107,9 +110,6 @@ direction TB
     class useTitulos {
         <<hook>>
     }
-    class useTitulos {
-        <<hook>>
-    }
 
     class TitulosContext {
         <<contexto>>
@@ -118,34 +118,41 @@ direction TB
         <<contexto>>
     }
 
-    App --> Home
-    Home *-- Header
-    Home *-- NavBar
-    Home --> Principal
-    Home *-- Footer
-    Home --> PerfilLocal
-    Home --> Avaliar
-    Principal *-- Catalogo
+    TitulosProvider --> App
+    App *-- Header
+    App *-- Footer
+    App --> Principal
+    App --> PerfilLocal
+    App --> Avaliar
+    Header *-- NavBar
+    Footer *-- Linha
     Principal *-- Pesquisa
+    Principal *-- Catalogo
+    Catalogo *-- Grade
+    Catalogo *-- CardTitulo
+    Catalogo *-- BotaoEnviar
     PerfilLocal *-- Coluna
-    Coluna *-- ListaFilmes
-    Coluna *-- ListaSeries
-    ListaFilmes *-- CardFilme
-    ListaSeries *-- CardSerie
+    Coluna *-- CardTitulo
+    Coluna *-- BotaoRemover
     Avaliar *-- DetalhesFilme
-    Avaliar *-- FormularioAvaliar
+    DetalhesFilme *-- FormularioAvaliar
 
-    Principal ..> useTitulos
-    useTitulos ..> tmdb
+    Header ..> Icones
+    Footer ..> Icones
+    Pesquisa ..> Icones
+    BotaoEnviar ..> Icones
+    BotaoRemover ..> Icones
 
+    Catalogo ..> tmdb
+
+    BotaoEnviar ..> useTitulos
+    BotaoRemover ..> useTitulos
     PerfilLocal ..> useTitulos
-    Avaliar ..> useTitulos
+    FormularioAvaliar ..> useTitulos
 
     useTitulos ..> TitulosContext
-    App ..> TitulosProvider
     TitulosProvider ..> TitulosContext
     TitulosProvider ..> Armazenamento
-
 ```
     
 ## Tecnologias utilizadas
@@ -158,6 +165,8 @@ direction TB
 - Axios
 - Prettier
 - API do TMDB
+- React Router DOM
+- Context API
 
 ## Funcionalidades implementadas
 - Exibição de filmes e séries populares utilizando a API do TMDB
@@ -166,20 +175,38 @@ direction TB
 - Possibilidade de adicionar filmes e séries à lista pessoal e remover títulos que já foram adicionados.
 - Utilização do localStorage para guardar os filmes e séries adicionados, mantendo os dados salvos no navegador
 - Navegação entre o catálogo e o perfil pela NavBar, assim como é possível acessar a página de avaliação clicando no pôster de qualquer filme ou série
+- Exibicao do poster, titulo e sinopse do filme ou serie selecionado na pagina de avaliacao
+- Possibilidade de avaliar cada titulo com uma nota de 1 a 10 e definir o status como "Quero assistir", "Assistindo" ou "Visto"
+- Exibicao no perfil dos titulos organizados em colunas de acordo com o status, junto com a nota dada pelo usuario
+- Atualizacao imediata das listas ao adicionar, remover ou avaliar um titulo, utilizando Context API para compartilhar o estado entre as telas
+- Utilizacao do localStorage tambem para guardar o status e a nota de cada titulo avaliado
+- Exibicao de mensagem de erro no catalogo quando a requisicao a API do TMDB falha
+
 
 ## Instruções para instalar, executar, testar e gerar a versão de produção
+
+### Pre requisitos
 - Pré-requisito: Node.js e npm instalados e chave da api TMDB.
 - Caso não tenha instalado o node, baixe no site https://nodejs.org/pt-br/download
+
+### Obtendo a chave da API do TMDB
 - Caso não tenha a chave da api TMDB siga o seguinte processo:
 1. Entre no site https://www.themoviedb.org/?language=pt-BR e entre na sua conta (crie uma caso não tenha)
 2. Clique no ícone de perfil e acessa as suas configurações.
 3. Clique em API
 4. Clique em solicitar chave da API
 5. Diga que "sim" é para o uso pessoal e aceite os termos
-6. Preencha o formulário e em seguida sua chave da API ja estará disponível 
+6. Preencha o formulário e em seguida sua chave da API ja estará disponível
+
+### Configuração da chave
+- O usuario devera criar um arquivo .env dentro do diretório executável do projeto e dentro desse arquivo colocar o mesmo conteudo citado no .env.example seguido da chave da API
+- Exemplo de como o arquivo .env deve ficar:
+
+```
+VITE_TMDB_API_KEY=sua_chave_aqui
+```
 
 ### Instalação e execução
-
 - Depois de clonar o repositório, entre na pasta do projeto e instale as dependências:
 
 ```
@@ -190,4 +217,29 @@ npm run dev
 
 - http://localhost:5173 sera mostrado no terminal para acessar a pagina do projeto
 
-- O usuario devera criar um arquivo .env dentro do diretório executável do projeto e dentro desse arquivo colocar o mesmo conteudo citado no .env.example seguido da chave da API
+
+### Qualidade do codigo
+- Para verificar a qualidade do codigo com o ESLint:
+
+```
+npm run lint
+```
+
+- Para formatar o codigo com o Prettier:
+
+```
+npm run format
+```
+
+### Build de producao
+- Para gerar a versao de producao, que sera criada na pasta dist:
+
+```
+npm run build
+```
+
+- Para visualizar a versao de producao localmente:
+
+```
+npm run preview
+```
