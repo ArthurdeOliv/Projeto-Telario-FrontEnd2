@@ -221,6 +221,6 @@
 #### Commit de 16/11/2026
 - As requisicoes do Catalogo agora estao em um hook
 - Deletando arquivos nao utilizados para limpeza do projeto
-
+- Limpando arquivos mortos e formatando codigo
 
 ### Nicolas Cardoso da Silva
