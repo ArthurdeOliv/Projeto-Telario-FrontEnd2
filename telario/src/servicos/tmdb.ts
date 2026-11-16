@@ -22,4 +22,11 @@ const listarTitulos = <TipoDoTitulo extends Filme | Serie>(
     .then((respostaDaApi) => respostaDaApi.data.results);
 };
 
-export { listarTitulos };
+type TipoTmdb = "movie" | "tv";
+
+const buscarDetalhes = (tipo: TipoTmdb, id: number) =>
+  api
+    .get<Filme | Serie>(`/${tipo}/${id}`)
+    .then((respostaDaApi) => respostaDaApi.data);
+
+export { listarTitulos, buscarDetalhes, type TipoTmdb };

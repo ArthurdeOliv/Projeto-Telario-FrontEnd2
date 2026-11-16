@@ -144,6 +144,7 @@ direction TB
     BotaoRemover ..> Icones
 
     Catalogo ..> tmdb
+    DetalhesFilme ..> tmdb
 
     BotaoEnviar ..> useTitulos
     BotaoRemover ..> useTitulos

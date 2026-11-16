@@ -13,12 +13,13 @@ const CardTitulo = ({ filme, serie, acao }: Props) => {
   if (!item) return null;
 
   const titulo = filme?.title ?? serie?.name ?? "";
+  const tipo = filme ? "movie" : "tv";
 
   return (
     <li className="col p-2 d-flex flex-column h-100">
       <div className="w-100 h-100 rounded-3 overflow-hidden">
         <div className="poster position-relative">
-          <Link to="/avaliar" state={{ titulo: item }} className="d-block">
+          <Link to={`/titulo/${tipo}/${item.id}`} className="d-block">
             <img
               src={`https://image.tmdb.org/t/p/w500/${item.poster_path}`}
               alt={titulo}

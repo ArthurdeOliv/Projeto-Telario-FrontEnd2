@@ -1,10 +1,37 @@
+import { useEffect, useState } from "react";
 import type { Filme, Serie } from "../../modelo/tipos";
+import { buscarDetalhes, type TipoTmdb } from "../../servicos/tmdb";
 import FormularioAvaliar from "../FormularioAvaliar";
 
-const DetalhesFilme = ({ titulo }: { titulo?: Filme | Serie }) => {
-  if (!titulo) {
-    return <p>Selecione um filme ou série para avaliar.</p>;
+const DetalhesFilme = ({ tipo, id }: { tipo: TipoTmdb; id: number }) => {
+  const [titulo, setTitulo] = useState<Filme | Serie>();
+  const [erro, setErro] = useState(false);
+
+  useEffect(() => {
+    let cancelado = false;
+
+    buscarDetalhes(tipo, id)
+      .then((detalhes) => {
+        if (!cancelado) setTitulo(detalhes);
+      })
+      .catch(() => {
+        if (!cancelado) setErro(true);
+      });
+
+    return () => {
+      cancelado = true;
+    };
+  }, [tipo, id]);
+
+  if (erro) {
+    return (
+      <p role="alert">
+        Não foi possível carregar os detalhes. Tente novamente.
+      </p>
+    );
   }
+
+  if (!titulo) return <p role="status">Carregando...</p>;
 
   const nome = "title" in titulo ? titulo.title : titulo.name;
 

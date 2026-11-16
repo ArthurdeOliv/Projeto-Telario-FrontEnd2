@@ -193,6 +193,13 @@
 - Removendo o componente ListaTitulos que deixou de ser usado
 - CardTitulo agora exibi a nota do usuario
 
+#### Commit de 15/11/2026
+- Criando a rota dinamica para a pagina de avaliar
+- Adicionando buscarDetalhes no servico tmdb para buscar o filme ou serie pelo id
+- Fazendo o Avaliar pegar o tipo e o id da url e mostrar mensagem quando o titulo for invalido
+- Atualizando o CardTitulo para usar a nova rota
+- Adicionando mensagem de carregando no Catalogo
+- Atualizando UML 
 
 ### Nicolas Cardoso da Silva
 

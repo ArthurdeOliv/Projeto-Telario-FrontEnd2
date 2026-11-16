@@ -9,11 +9,13 @@ const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
   const [filmes, setFilmes] = useState<Filme[]>([]);
   const [series, setSeries] = useState<Serie[]>([]);
   const [erro, setErro] = useState("");
+  const [carregando, setCarregando] = useState(true);
 
   useEffect(() => {
     const carregarTitulos = async () => {
       try {
         setErro("");
+        setCarregando(true);
         const [filmesEncontrados, seriesEncontradas] = await Promise.all([
           listarTitulos<Filme>("movie", tituloBuscado),
           listarTitulos<Serie>("tv", tituloBuscado),
@@ -24,6 +26,8 @@ const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
       } catch {
         setErro("Não foi possível carregar os títulos. Tente novamente.");
       }
+
+      setCarregando(false);
     };
 
     carregarTitulos();
@@ -31,6 +35,7 @@ const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
 
   return (
     <div className="">
+      {carregando && <p role="status">Carregando...</p>}
       {erro && <p role="alert">{erro}</p>}
       <Grade
         card={filmes.map((filme) => (
