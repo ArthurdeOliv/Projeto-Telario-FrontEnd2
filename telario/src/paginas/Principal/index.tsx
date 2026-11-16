@@ -9,7 +9,7 @@ const Principal = () => {
     <main className="h-100 p-2 m-2">
       <Pesquisa buscarTitulo={setTituloBuscado} />
       <h4 className="pt-4 ps-3">Populares</h4>
-      <Catalogo tituloBuscado={tituloBuscado} />
+      <Catalogo key={tituloBuscado} tituloBuscado={tituloBuscado} />
     </main>
   );
 };

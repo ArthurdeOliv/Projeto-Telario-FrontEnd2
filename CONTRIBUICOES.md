@@ -211,3 +211,16 @@
 - Adição e implementação dos hooks personalizados e contextos para gerenciar o estado do catálogo e da lista pessoal de filmes e séries.
 - Estilização da página avaliar.
 - Mudança na estética do footer.
+
+
+## Entrega intermediária 4
+
+
+### Arthur de Oliveira
+
+#### Commit de 16/11/2026
+- As requisicoes do Catalogo agora estao em um hook
+- Deletando arquivos nao utilizados para limpeza do projeto
+
+
+### Nicolas Cardoso da Silva

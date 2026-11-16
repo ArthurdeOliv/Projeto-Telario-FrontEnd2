@@ -111,6 +111,10 @@ direction TB
         <<hook>>
     }
 
+    class useCatalogo {
+        <<hook>>
+    }
+
     class TitulosContext {
         <<contexto>>
     }
@@ -143,7 +147,7 @@ direction TB
     BotaoEnviar ..> Icones
     BotaoRemover ..> Icones
 
-    Catalogo ..> tmdb
+    useCatalogo ..> tmdb
     DetalhesFilme ..> tmdb
 
     BotaoEnviar ..> useTitulos
@@ -151,6 +155,8 @@ direction TB
     PerfilLocal ..> useTitulos
     FormularioAvaliar ..> useTitulos
 
+    Catalogo ..> useCatalogo
+    
     useTitulos ..> TitulosContext
     TitulosProvider ..> TitulosContext
     TitulosProvider ..> Armazenamento

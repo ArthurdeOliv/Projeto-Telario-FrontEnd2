@@ -1,42 +1,19 @@
-import { useEffect, useState } from "react";
-import type { Filme, Serie } from "../../modelo/tipos";
 import Grade from "../Grade";
 import CardTitulo from "../CardTitulo";
 import BotaoEnviar from "../BotaoEnviar";
-import { listarTitulos } from "../../servicos/tmdb";
+import useCatalogo from "../../hooks/useCatalogo";
 
 const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
-  const [filmes, setFilmes] = useState<Filme[]>([]);
-  const [series, setSeries] = useState<Serie[]>([]);
-  const [erro, setErro] = useState("");
-  const [carregando, setCarregando] = useState(true);
-
-  useEffect(() => {
-    const carregarTitulos = async () => {
-      try {
-        setErro("");
-        setCarregando(true);
-        const [filmesEncontrados, seriesEncontradas] = await Promise.all([
-          listarTitulos<Filme>("movie", tituloBuscado),
-          listarTitulos<Serie>("tv", tituloBuscado),
-        ]);
-
-        setFilmes(filmesEncontrados);
-        setSeries(seriesEncontradas);
-      } catch {
-        setErro("Não foi possível carregar os títulos. Tente novamente.");
-      }
-
-      setCarregando(false);
-    };
-
-    carregarTitulos();
-  }, [tituloBuscado]);
+  const { filmes, series, carregando, erro } = useCatalogo(tituloBuscado);
 
   return (
-    <div className="">
+    <div>
       {carregando && <p role="status">Carregando...</p>}
-      {erro && <p role="alert">{erro}</p>}
+      {erro && (
+        <p role="alert">
+          Não foi possível carregar os títulos. Tente novamente.
+        </p>
+      )}
       <Grade
         card={filmes.map((filme) => (
           <CardTitulo
@@ -46,7 +23,6 @@ const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
           />
         ))}
       />
-
       <Grade
         card={series.map((serie) => (
           <CardTitulo
