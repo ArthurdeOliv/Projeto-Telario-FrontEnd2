@@ -222,5 +222,8 @@
 - As requisicoes do Catalogo agora estao em um hook
 - Deletando arquivos nao utilizados para limpeza do projeto
 - Limpando arquivos mortos e formatando codigo
+- Refatorando o principal para Home
+- Atualizando documentacao
+- Atualizando UML
 
 ### Nicolas Cardoso da Silva

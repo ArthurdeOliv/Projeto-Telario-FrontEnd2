@@ -2,7 +2,7 @@ import { Routes, Route, BrowserRouter } from "react-router-dom";
 import PerfilLocal from "./componentes/PerfilLocal";
 import Header from "./componentes/Header";
 import Footer from "./componentes/Footer";
-import Principal from "./paginas/Principal";
+import Home from "./paginas/Home";
 import Avaliar from "./componentes/Avaliar";
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
         <div className="p-4 flex-grow-1">
           <Header titulo="TELÁRIO" />
           <Routes>
-            <Route index element={<Principal />} />
+            <Route index element={<Home />} />
             <Route path="perfil" element={<PerfilLocal />} />
             <Route path="titulo/:tipo/:id" element={<Avaliar />} />
             <Route

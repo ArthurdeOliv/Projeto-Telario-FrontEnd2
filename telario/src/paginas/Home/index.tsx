@@ -2,7 +2,7 @@ import { useState } from "react";
 import Pesquisa from "../../componentes/Pesquisa";
 import Catalogo from "../../componentes/Catalogo";
 
-const Principal = () => {
+const Home = () => {
   const [tituloBuscado, setTituloBuscado] = useState("");
 
   return (
@@ -14,4 +14,4 @@ const Principal = () => {
   );
 };
 
-export default Principal;
+export default Home;

@@ -63,7 +63,7 @@ direction TB
     class Icones {
         <<componente>>
     }
-    class Principal {
+    class Home {
         <<componente>>
     }
     class Catalogo {
@@ -125,13 +125,13 @@ direction TB
     TitulosProvider --> App
     App *-- Header
     App *-- Footer
-    App --> Principal
+    App --> Home
     App --> PerfilLocal
     App --> Avaliar
     Header *-- NavBar
     Footer *-- Linha
-    Principal *-- Pesquisa
-    Principal *-- Catalogo
+    Home *-- Pesquisa
+    Home *-- Catalogo
     Catalogo *-- Grade
     Catalogo *-- CardTitulo
     Catalogo *-- BotaoEnviar
@@ -188,6 +188,9 @@ direction TB
 - Atualizacao imediata das listas ao adicionar, remover ou avaliar um titulo, utilizando Context API para compartilhar o estado entre as telas
 - Utilizacao do localStorage tambem para guardar o status e a nota de cada titulo avaliado
 - Exibicao de mensagem de erro no catalogo quando a requisicao a API do TMDB falha
+- Exibição dos detalhes do título buscados na API pelo id da rota
+- Hooks personalizados para acessar a lista pessoal e as requisicoes do catalogo
+- Mensagem de erro quando a requisição falha
 
 
 ## Instruções para instalar, executar, testar e gerar a versão de produção
