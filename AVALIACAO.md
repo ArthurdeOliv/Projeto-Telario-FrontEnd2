@@ -6,7 +6,7 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Arthur de Oliveira e Nicolas Cardoso da Silva  
 **Repositório:** `fe2-2026-2-projeto-equipe-8`  
 **Projeto:** Telário  
-**Nota provisória:** 7,4
+**Nota provisória:** 9,1
 
 | etapa         | commit    | data       | entrega    | peso |      nota |
 | ------------- | --------- | ---------- | ---------- | ---: | --------: |
@@ -16,6 +16,8 @@ Avaliação do projeto da disciplina Programação Frontend II.
 | entrega 2     | `3c9fc15` | 01/11/2026 | 01/11/2026 |  7,5 |       6,5 |
 | recuperação 2 | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       8,5 |
 | entrega 3     | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       4,7 |
+| recuperação 3 | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,5 |
+| entrega 4     | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,3 |
 
 ## Proposta
 
@@ -138,7 +140,6 @@ O README padrão foi removido, `strict` e `CONTRIBUICOES.md` estão presentes, e
 **Commit avaliado:** `2e261c0`
 **Nota:** 8,5
 
-
 | critério                               | pontos possíveis | pontos obtidos |
 | -------------------------------------- | ---------------: | -------------: |
 | telas principais previstas na proposta |              4,0 |            3,0 |
@@ -174,7 +175,6 @@ E3 integrou a TMDB para catálogo e pesquisa, além de listas e navegação; det
 | README e `CONTRIBUICOES.md`                                          |              0,5 |            0,4 |
 | **Total**                                                            |         **10,0** |        **4,7** |
 
-
 ### Conferência das contribuições
 
 Não há seção de E3 em `CONTRIBUICOES.md`. O commit `2e261c0` altera somente o README; a implementação de catálogo, listas e navegação está em commits anteriores, sem descrição das contribuições da etapa.
@@ -187,3 +187,62 @@ Não há seção de E3 em `CONTRIBUICOES.md`. O commit `2e261c0` altera somente 
 - Fazer a avaliação alterar estado, persistir nota, status e resenha e atualizar as listas imediatamente.
 - Adicionar estados visuais de carregamento e erro nas telas que consomem dados.
 - Registrar os commits e as contribuições individuais da E3.
+
+### Recuperação 3
+
+**Prazo da recuperação:** 15/11/2026  
+**Data da entrega recuperação:** 15/11/2026  
+**Issue:** [#3 — Recuperação — entrega intermediária 3](https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-8/issues/3)  
+**Commit avaliado:** `cce54f8`  
+**Nota:** 9,5
+
+| critério                                                             | pontos possíveis | pontos obtidos |
+| -------------------------------------------------------------------- | ---------------: | -------------: |
+| funcionalidades principais da modalidade implementadas e funcionando |              3,0 |            3,0 |
+| roteamento e navegação entre páginas                                 |              2,0 |            2,0 |
+| gerenciamento de estado local e via contexto                         |              2,5 |            2,5 |
+| hooks personalizados                                                 |              2,0 |            1,5 |
+| README e `CONTRIBUICOES.md`                                          |              0,5 |            0,5 |
+| **Total**                                                            |         **10,0** |        **9,5** |
+
+- `TitulosContext` e `TitulosProvider` compartilham as listas e as ações, e a avaliação passou a salvar nota e status, com persistência e atualização imediata das listas.
+- A rota dinâmica leva à página de avaliação, que busca os detalhes do título na API.
+- `CONTRIBUICOES.md` foi organizado por entrega.
+- O único hook personalizado é `useTitulos`, que apenas acessa o contexto.
+
+## Entrega 4
+
+**Prazo da entrega:** 15/11/2026  
+**Data da entrega:** 15/11/2026  
+**Commit avaliado:** `cce54f8`  
+**Nota:** 9,3
+
+E4 consolidou catálogo, busca, avaliação e lista pessoal com a TMDB e o `localStorage`.
+
+Testes unitários, tratamento visual de carregamento e erro e validação em tempo de execução dos dados recebidos da API foram transferidos para a entrega final. A nota é o total obtido sobre 7,0, convertido para 10 e arredondado para cima.
+
+### Rubrica aplicada
+
+| critério                                                            | pontos possíveis | pontos obtidos |
+| ------------------------------------------------------------------- | ---------------: | -------------: |
+| conclusão das funcionalidades mínimas da modalidade                 |              2,0 |            2,0 |
+| consumo da API externa, com tipagem e validação dos dados recebidos |              2,0 |            2,0 |
+| persistência de dados após recarregar a página                      |              1,0 |            1,0 |
+| qualidade do código: scripts `lint` e `format` sem erros            |              1,5 |            1,5 |
+| README e `CONTRIBUICOES.md`                                         |              0,5 |            0,0 |
+| **Total**                                                           |          **7,0** |        **6,5** |
+| **Nota (total ÷ 7 × 10)**                                           |         **10,0** |        **9,3** |
+
+- `listarTitulos` e `buscarDetalhes` tipam a resposta pelos genéricos do axios.
+- Títulos, status e nota ficam no `localStorage`, lidos com `JSON.parse` sem validação.
+- `npm run lint` e `prettier --check .` passam.
+- `CONTRIBUICOES.md` não tem seção para a Entrega 4.
+
+### Conferência das contribuições
+
+Os commits da etapa são de Arthur (7) e Nicolas (4).
+
+### Pontos a corrigir
+
+- Validar os dados lidos do `localStorage`.
+- Registrar as contribuições da Entrega 4 em `CONTRIBUICOES.md`.
