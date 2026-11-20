@@ -227,3 +227,9 @@
 - Atualizando UML
 
 ### Nicolas Cardoso da Silva
+
+#### Commit de 20/11/2026
+- Adição de mensagem no Catálogo quando a busca não encontra filmes ou séries.
+- Validação dos dados recebidos da API TMDB antes de exibi-los.
+- Validação dos títulos, status e notas lidos do localStorage, com remoção de dados inválidos.
+- Atualização do README com as funcionalidades implementadas na entrega intermediária 4.

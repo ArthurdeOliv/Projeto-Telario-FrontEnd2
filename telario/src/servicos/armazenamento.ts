@@ -1,11 +1,71 @@
-import type { Filme, Serie } from "../modelo/tipos";
+import { listaStatus, type Filme, type Serie } from "../modelo/tipos";
 
 type Titulo = Filme | Serie;
 type Chave = "filmes" | "series";
 
+const ehTitulo = (valor: unknown, chave: Chave): valor is Titulo =>
+  typeof valor === "object" &&
+  valor !== null &&
+  "id" in valor &&
+  typeof valor.id === "number" &&
+  "vote_average" in valor &&
+  typeof valor.vote_average === "number" &&
+  "overview" in valor &&
+  typeof valor.overview === "string" &&
+  "poster_path" in valor &&
+  typeof valor.poster_path === "string" &&
+  (!("status" in valor) ||
+    valor.status === undefined ||
+    listaStatus.some((status) => status === valor.status)) &&
+  (!("notaUsuario" in valor) ||
+    valor.notaUsuario === undefined ||
+    (typeof valor.notaUsuario === "number" &&
+      valor.notaUsuario >= 1 &&
+      valor.notaUsuario <= 10)) &&
+  (chave === "filmes"
+    ? "title" in valor &&
+      typeof valor.title === "string" &&
+      "release_date" in valor &&
+      typeof valor.release_date === "string"
+    : "name" in valor &&
+      typeof valor.name === "string" &&
+      "first_air_date" in valor &&
+      typeof valor.first_air_date === "string" &&
+      (!("episodios" in valor) ||
+        valor.episodios === undefined ||
+        typeof valor.episodios === "number"));
+
 const listarSalvos = <T extends Titulo>(chave: Chave): T[] => {
-  const textoSalvo = localStorage.getItem(chave) || "[]";
-  return JSON.parse(textoSalvo);
+  const textoSalvo = localStorage.getItem(chave);
+  if (textoSalvo === null) return [];
+
+  let dados: unknown;
+  try {
+    dados = JSON.parse(textoSalvo);
+  } catch (erro) {
+    console.error(`Dados inválidos no localStorage ("${chave}").`, erro);
+    localStorage.setItem(chave, "[]");
+    return [];
+  }
+
+  if (!Array.isArray(dados)) {
+    console.error(
+      `Dados inválidos no localStorage ("${chave}"): esperado uma lista.`,
+    );
+    localStorage.setItem(chave, "[]");
+    return [];
+  }
+
+  const titulosValidos = dados.filter((item): item is T =>
+    ehTitulo(item, chave),
+  );
+
+  if (titulosValidos.length !== dados.length) {
+    console.warn(`Itens inválidos removidos do localStorage ("${chave}").`);
+    localStorage.setItem(chave, JSON.stringify(titulosValidos));
+  }
+
+  return titulosValidos;
 };
 
 const salvarTitulo = (titulo: Titulo, chave: Chave) => {

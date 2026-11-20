@@ -191,6 +191,9 @@ direction TB
 - Exibição dos detalhes do título buscados na API pelo id da rota
 - Hooks personalizados para acessar a lista pessoal e as requisicoes do catalogo
 - Mensagem de erro quando a requisição falha
+- Validação dos dados recebidos da API do TMDB antes de exibi-los
+- Mensagem quando a busca não encontra nenhum título
+- Validação dos dados lidos do localStorage antes de exibi-los
 
 
 ## Instruções para instalar, executar, testar e gerar a versão de produção

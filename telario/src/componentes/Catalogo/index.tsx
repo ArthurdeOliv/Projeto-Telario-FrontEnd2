@@ -10,8 +10,13 @@ const Catalogo = ({ tituloBuscado }: { tituloBuscado: string }) => {
     <div>
       {carregando && <p role="status">Carregando...</p>}
       {erro && (
-        <p role="alert">
+        <p className="text-center" role="alert">
           Não foi possível carregar os títulos. Tente novamente.
+        </p>
+      )}
+      {!carregando && !erro && filmes.length === 0 && series.length === 0 && (
+        <p className="text-center" role="status">
+          Nenhum título encontrado.
         </p>
       )}
       <Grade
