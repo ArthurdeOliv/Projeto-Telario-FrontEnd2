@@ -233,3 +233,10 @@
 - Validação dos dados recebidos da API TMDB antes de exibi-los.
 - Validação dos títulos, status e notas lidos do localStorage, com remoção de dados inválidos.
 - Atualização do README com as funcionalidades implementadas na entrega intermediária 4.
+
+## Entrega final
+
+### Arthur de Oliveira
+
+### Nícolas Cardoso da Silva
+- Adicionando pasta de testes e vitest adicionando como dependencia de desenvolvimento
