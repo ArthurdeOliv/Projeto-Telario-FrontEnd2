@@ -22,21 +22,19 @@ const Pesquisa = ({
       }}
     >
       <div className="input-group input-group-lg">
-        <button className="btn btn-outline-secondary bg-black" type="submit">
+        <button
+          className="btn btn-outline-secondary bg-black"
+          type="submit"
+          aria-label="Pesquisar"
+        >
           <Search />
         </button>
-
-        <label
-          htmlFor="campo-pesquisa"
-          className="input-group-text bg-black text-white border-secondary"
-        >
-          Pesquisar
-        </label>
 
         <input
           id="campo-pesquisa"
           type="text"
-          placeholder="Digite um titulo"
+          aria-label="Pesquisar título"
+          placeholder="Digite um título"
           className="form-control text-white bg-black border-secondary shadow-none"
           ref={campoPesquisa}
         />

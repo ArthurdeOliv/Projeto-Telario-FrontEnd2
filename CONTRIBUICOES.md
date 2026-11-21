@@ -240,3 +240,4 @@
 
 ### Nícolas Cardoso da Silva
 - Adicionando pasta de testes e vitest adicionando como dependencia de desenvolvimento
+- Ajustes feitos com bootstrap para tornar o projeto responsivo em diferentes tamanhos de tela.

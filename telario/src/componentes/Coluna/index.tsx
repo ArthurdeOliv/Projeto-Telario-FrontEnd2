@@ -17,7 +17,7 @@ const Coluna = ({ tamanho, titulo, filmes, series }: ColunaProps) => {
     <div className={`col-12 col-lg${tamanho ? `-${tamanho}` : ""}`}>
       <div className="p-2 m-2">
         <h4>{titulo}</h4>
-        <ul className="row row-cols-2 g-3 list-unstyled m-0 p-0">
+        <ul className="row row-cols-1 row-cols-sm-2 g-3 list-unstyled m-0 p-0">
           {listaFilmes.map((filme) => (
             <CardTitulo
               key={filme.id}

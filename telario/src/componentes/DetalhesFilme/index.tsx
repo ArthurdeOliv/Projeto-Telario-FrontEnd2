@@ -37,14 +37,14 @@ const DetalhesFilme = ({ tipo, id }: { tipo: TipoTmdb; id: number }) => {
 
   return (
     <div className="row align-items-start">
-      <div className="col-4 col-md-3 col-lg-4 mb-3">
+      <div className="col-8 col-sm-4 col-md-3 mb-3 mx-auto mx-sm-0">
         <img
           src={`https://image.tmdb.org/t/p/w500/${titulo.poster_path}`}
           alt={`Pôster de ${nome}`}
           className="img-fluid rounded"
         />
       </div>
-      <div className="col-8 col-md-9 col-lg-8">
+      <div className="col-12 col-sm-8 col-md-9">
         <h4 className="pb-3">{nome}</h4>
         <h5 className="pb-2">Sinopse:</h5>
         <p>{titulo.overview || "Sinopse não disponível."}</p>

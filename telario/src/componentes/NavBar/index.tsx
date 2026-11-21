@@ -2,7 +2,7 @@ import { NavLink } from "react-router-dom";
 
 const NavBar = () => {
   return (
-    <nav className="p-3 m-1 rounded d-flex justify-content-center gap-4">
+    <nav className="p-1 m-0 rounded d-flex justify-content-center gap-3 gap-sm-4">
       <NavLink
         to="/"
         className={({ isActive }) =>
