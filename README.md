@@ -174,6 +174,7 @@ direction TB
 - API do TMDB
 - React Router DOM
 - Context API
+- jsdom
 
 ## Funcionalidades implementadas
 - Exibição de filmes e séries populares utilizando a API do TMDB
@@ -230,6 +231,12 @@ npm run dev
 
 - http://localhost:5173 sera mostrado no terminal para acessar a pagina do projeto
 
+### Testes
+- Para executar os testes:
+
+```
+npm run test: "numero do teste a ser executado"
+```
 
 ### Qualidade do codigo
 - Para verificar a qualidade do codigo com o ESLint:

@@ -238,6 +238,13 @@
 
 ### Arthur de Oliveira
 
+#### Commit de 22/11/2026
+- Criacao do teste do componente Grade
+- Adicao do script test:1 no package.json para executar o teste do Grade
+- Remocao do arquivo exemplo dos testes
+- Formatacao do codigo
+- Atualizando documentacao
+
 ### Nícolas Cardoso da Silva
 - Adicionando pasta de testes e vitest adicionando como dependencia de desenvolvimento
 - Ajustes feitos com bootstrap para tornar o projeto responsivo em diferentes tamanhos de tela.
