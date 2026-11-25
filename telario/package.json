@@ -10,6 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:1": "vitest run ./src/testes/Grade.test.ts --reporter verbose",
+    "test:2": "vitest run ./src/testes/Pesquisa.test.ts --reporter verbose",
+    "test:3": "vitest run ./src/testes/Linha.test.ts --reporter verbose",
     "format": "prettier --write ."
   },
   "dependencies": {

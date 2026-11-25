@@ -8,6 +8,11 @@ const Footer = () => {
       <Linha icone={<Whatsapp />} texto="(48) 9876-5432" />
       <Linha icone={<Email />} texto="telario@gmail.com" />
       <Linha icone={<Instagram />} texto="@telario.ofc" />
+      <Linha texto="Créditos:" />
+      <Linha
+        link="https://www.themoviedb.org/"
+        texto="https://www.themoviedb.org/"
+      />
     </footer>
   );
 };

@@ -4,18 +4,18 @@
 - Arthur de Oliveira
 - Nicolas Cardoso da Silva
 
-## Título provisório
+## Título do projeto
 - Telário
 
 ## Modalidade
 - Aplicação web tradicional
 
 ## Descrição da aplicação
-- O Telário é uma biblioteca/catálogo pessoal de filmes e séries. No catálogo, usuário busca títulos no catálogo, adiciona à sua lista para acompanhar cada um deles. Ademais, ao clicar no poster, o usuário pode avaliar o título em outra tela e classificar como "Quero ver", "Assistindo" ou "Visto", e dar uma nota sobre o que já assistiu. Além disso, a aplicação terá função de remoção de itens da lista.
-Na área de perfil, não vai ter login, cadastro nem senha, porque autenticação de verdade está fora do escopo do projeto. Ademais, não vamos ter back-end, então tudo que o usuário faz fica salvo no localStorage do navegador, como a lista de títulos, o status de cada um e a avaliação. Assim, quando a página é recarregada ou fechada e aberta de novo, os dados continuam lá, mas como fica salvo só naquele navegador, os dados não passam de um dispositivo para outro.
+- O Telário é uma biblioteca e catálogo pessoal de filmes e séries. No catálogo, é possível buscar títulos, adicioná-los à lista pessoal e removê-los. Ao selecionar um pôster, o usuário acessa os detalhes do título e pode avaliá-lo, dando uma nota de 1 a 10 e escolhendo entre os status "Quero assistir", "Assistindo" e "Visto".
+- A aplicação não possui login, cadastro ou back-end. A lista de filmes e séries, seus status e as avaliações são salvos no `localStorage` do navegador. Os dados permanecem após recarregar ou reabrir a página, mas ficam disponíveis apenas naquele navegador e dispositivo.
 
-## API externa pretendida
-- Optamos pelo TMDB (The Movie Database), que é um catálogo de filmes e séries mantido pela comunidade. A API é gratuita para uso não comercial, desde que o TMDB seja creditado como fonte. Com cerca de 150 endpoints, a API devolve em JSON dados como título, sinopse, gêneros, nota, elenco e caminhos de imagens. Ela fornece o catálogo, e o usuário acrescenta status e nota, ligados ao filme pelo id. A API também sustenta a busca, a listagem e a página de detalhes. A chave da API do TMDB não será enviada ao repositório. Ela ficará em um arquivo .env local, que estará no .gitignore para evitar que seja versionado. Também teremos um arquivo .env.example mostrando qual variável precisa ser configurada, sem incluir o valor real da chave.
+## API externa utilizada
+- A aplicação usa a API do TMDB (The Movie Database) para buscar e exibir filmes e séries populares e carregar os detalhes de cada título. A API fornece dados como título, sinopse, nota e caminho do pôster; o usuário mantém seu status e sua avaliação localmente, associados ao identificador do título. O uso não comercial requer atribuição ao TMDB. A chave é configurada localmente na variável `VITE_TMDB_API_KEY`, em um arquivo `.env` ignorado pelo Git. O arquivo `.env.example` indica essa variável sem incluir uma chave real.
 
 - Sobre:
  https://developer.themoviedb.org
@@ -23,22 +23,22 @@ Na área de perfil, não vai ter login, cadastro nem senha, porque autenticaçã
 ## Justificativa
 Escolhemos esse tema porque gostamos da ideia de criar uma aplicação para organizar filmes e séries de uma forma simples e prática. Além de ser um projeto que pode ser útil no dia a dia, ele permite que nós dois coloquemos em prática o que sabemos até agora.
 
-Pretendemos aplicar os requisitos técnicos da seguinte forma:
+Os requisitos técnicos estão aplicados da seguinte forma:
 
-- React e TypeScript: usar React para dividir a interface em componentes e TypeScript para definir os tipos de dados e ajudar a evitar erros no código.
-- Vite e tipagem estrita: utilizar Vite no ambiente de desenvolvimento e configurar o tsconfig.json com tipagem estrita, conforme solicitado na disciplina.
-- Componentização e estilos: organizar a interface em componentes reutilizáveis e utilizar uma biblioteca ou framework de estilos para manter um visual consistente.
-- Gerenciamento de estado: lista, status, notas e tema são usados em várias telas, então o estado será compartilhado entre elas.
-- Hooks personalizados: criar hooks para reutilizar lógicas da aplicação, como o acesso e o gerenciamento dos dados salvos no navegador.
-- Navegação entre páginas: teremos páginas separadas para o catálogo/busca, os detalhes de um título, a lista pessoal e o perfil, com rotas entre elas.
-- Consumo de API externa: a busca, a listagem e os detalhes dos títulos vêm da API do TMDB.
-- Usar a biblioteca Axios para fazer as requisições HTTP à API do TMDB, que retorna os dados em JSON.
-- Testes unitários: escrever testes para verificar se funções e componentes importantes estão funcionando como esperado.
-- Persistência no navegador: lista, status, notas, tema e perfil local são guardados no localStorage do navegador, como explicado anteriormente.
-- Feedback de carregamento, sucesso, vazio e erro: cada ação importante vai mostrar para o usuário o que está acontecendo, porque lidar com esses casos é necessário para proporcionar uma boa experiência.
-- Responsividade: planejar a interface para se adaptar a diferentes tamanhos de tela, entre 320 px e 1920 px, funcionando bem tanto em dispositivos móveis quanto em computadores.
+- React e TypeScript: a interface é dividida em componentes React e os tipos de dados são definidos com TypeScript.
+- Vite e tipagem estrita: o Vite é usado no ambiente de desenvolvimento e o TypeScript está configurado com verificação estrita.
+- Componentização e estilos: a interface usa componentes reutilizáveis e Bootstrap para os estilos.
+- Gerenciamento de estado: o estado compartilhado contém a lista de filmes e séries, seus status e avaliações, usando Context API.
+- Hooks personalizados: hooks reutilizam a lógica de acesso à lista pessoal e de carregamento do catálogo.
+- Navegação entre páginas: React Router permite acessar o catálogo, o perfil com a lista pessoal e a página de avaliação de cada título.
+- Consumo de API externa: a busca, os títulos populares e os detalhes são carregados pela API do TMDB.
+- Requisições HTTP: Axios é usado para consultar a API do TMDB.
+- Testes: Vitest executa testes dos componentes Grade, Linha e Pesquisa.
+- Persistência no navegador: os títulos salvos, seus status e suas avaliações são mantidos no `localStorage`.
+- Feedback: a interface informa estados de carregamento, erro e busca sem resultados, além de confirmar quando uma avaliação é salva.
+- Responsividade: classes do Bootstrap adaptam a interface a diferentes tamanhos de tela.
 
-Também teremos os scripts dev, build, test, lint e format no package.json, para iniciar o ambiente de desenvolvimento, gerar a versão de produção, executar os testes, verificar a qualidade do código e formatar os arquivos.
+O `package.json` contém os scripts `dev`, `build`, `test`, `lint` e `format` para iniciar o ambiente de desenvolvimento, gerar a versão de produção, executar os testes, verificar o código e formatar os arquivos.
 
 ## Estrutura do projeto
 ```mermaid

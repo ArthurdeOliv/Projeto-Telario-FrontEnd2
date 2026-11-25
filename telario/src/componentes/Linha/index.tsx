@@ -3,12 +3,19 @@ import type { ReactNode } from "react";
 interface Props {
   icone?: ReactNode;
   texto: string;
+  link?: string;
 }
 
-const Linha = ({ icone, texto }: Props) => {
+const Linha = ({ icone, texto, link }: Props) => {
   return (
     <p className="m-1">
-      {icone} {texto}
+      <a
+        className="text-decoration-none text-light"
+        href={link}
+        target="_blank"
+      >
+        {icone} {texto}
+      </a>
     </p>
   );
 };
