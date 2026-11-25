@@ -245,6 +245,9 @@
 - Formatacao do codigo
 - Atualizando documentacao
 
+#### Commit de 25/11/2026
+- Atualizando o teste da grade para nao depender do DOM do navegador
+
 ### Nícolas Cardoso da Silva
 - Adicionando pasta de testes e vitest adicionando como dependencia de desenvolvimento
 - Ajustes feitos com bootstrap para tornar o projeto responsivo em diferentes tamanhos de tela.
