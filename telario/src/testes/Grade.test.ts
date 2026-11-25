@@ -17,7 +17,7 @@ describe("Componente Grade", () => {
     expect(html).toContain("<li>Parasita</li>");
   });
 
-  test("renderiza uma lista vazia quando nÃ£o recebe cards", () => {
+  test("renderiza uma lista vazia quando não recebe cards", () => {
     const html = renderizarGrade();
 
     expect(html).toContain("<ul");

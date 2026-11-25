@@ -8,9 +8,7 @@ const renderizarLinha = (texto: string, icone?: ReactNode) =>
 
 describe("Componente Linha", () => {
   test("renderiza o texto sem ícone", () => {
-    expect(renderizarLinha("Telefone")).toBe(
-      '<p class="m-1"> Telefone</p>',
-    );
+    expect(renderizarLinha("Telefone")).toBe('<p class="m-1"> Telefone</p>');
   });
 
   test("renderiza o ícone junto com o texto", () => {

@@ -249,6 +249,15 @@
 - Atualizando o teste da grade para nao depender do DOM do navegador
 
 ### Nícolas Cardoso da Silva
+
+### Commit de 21/11/2026
 - Adicionando pasta de testes e vitest adicionando como dependencia de desenvolvimento
 - Ajustes feitos com bootstrap para tornar o projeto responsivo em diferentes tamanhos de tela.
+
+### Commit de 24/11/2026
 - Criação do teste do componente Pesquisa.
+
+### Commit de 25/11/2026
+- Adição do teste para o componente.
+- Removendo assets que não estão sendo utilizados.
+
