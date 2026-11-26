@@ -247,6 +247,8 @@
 
 #### Commit de 25/11/2026
 - Atualizando o teste da grade para nao depender do DOM do navegador
+- Removendo imagens nao utilizadas
+- Alterando icone da pagina
 
 ### Nícolas Cardoso da Silva
 
