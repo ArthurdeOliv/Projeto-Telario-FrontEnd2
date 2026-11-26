@@ -18,4 +18,14 @@ describe("Componente Linha", () => {
       '<p class="m-1"><span>★</span> Telefone</p>',
     );
   });
+
+  test("renderiza o texto como link quando a URL é informada", () => {
+    expect(
+      renderToStaticMarkup(
+        createElement(Linha, { texto: "Telefone", link: "https://example.com" }),
+      ),
+    ).toBe(
+      '<p class="m-1"><a class="text-decoration-none text-light" href="https://example.com" target="_blank"> Telefone</a></p>',
+    );
+  });
 });
