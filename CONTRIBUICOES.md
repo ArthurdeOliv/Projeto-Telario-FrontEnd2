@@ -261,6 +261,6 @@
 
 ### Commit de 25/11/2026
 - Adição do teste para o componente.
-- Removendo assets que não estão sendo utilizados.
+- Removendo arquivos que não estão sendo utilizados.
 - Ajuste do README.md
-
+- Complementação do footer com créditos ao fornecedor da api 
