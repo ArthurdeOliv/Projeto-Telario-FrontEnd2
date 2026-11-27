@@ -6,7 +6,7 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Arthur de Oliveira e Nicolas Cardoso da Silva  
 **Repositório:** `fe2-2026-2-projeto-equipe-8`  
 **Projeto:** Telário  
-**Nota provisória:** 9,1
+**Nota provisória:** 9,3
 
 | etapa         | commit    | data       | entrega    | peso |      nota |
 | ------------- | --------- | ---------- | ---------- | ---: | --------: |
@@ -18,6 +18,7 @@ Avaliação do projeto da disciplina Programação Frontend II.
 | entrega 3     | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       4,7 |
 | recuperação 3 | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,5 |
 | entrega 4     | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,3 |
+| recuperação 4 | `10f8d51` | 25/11/2026 | 20/11/2026 |  7,5 |      10,0 |
 
 ## Proposta
 
@@ -246,3 +247,29 @@ Os commits da etapa são de Arthur (7) e Nicolas (4).
 
 - Validar os dados lidos do `localStorage`.
 - Registrar as contribuições da Entrega 4 em `CONTRIBUICOES.md`.
+
+### Recuperação 4
+
+**Prazo da recuperação:** 25/11/2026  
+**Data da entrega recuperação:** 20/11/2026  
+**Issue:** [#4 — Recuperação — entrega intermediária 4](https://github.com/IFSC-FE2/fe2-2026-2-projeto-equipe-8/issues/4)  
+**Commit avaliado:** `10f8d51`  
+**Nota:** 10,0
+
+| critério                                                            | pontos possíveis | pontos obtidos |
+| ------------------------------------------------------------------- | ---------------: | -------------: |
+| conclusão das funcionalidades mínimas da modalidade                 |              2,0 |            2,0 |
+| consumo da API externa, com tipagem e validação dos dados recebidos |              2,0 |            2,0 |
+| persistência de dados após recarregar a página                      |              1,0 |            1,0 |
+| qualidade do código: scripts `lint` e `format` sem erros            |              1,5 |            1,5 |
+| README e `CONTRIBUICOES.md`                                         |              0,5 |            0,5 |
+| **Total**                                                           |          **7,0** |        **7,0** |
+| **Nota (total ÷ 7 × 10)**                                           |         **10,0** |       **10,0** |
+
+- `armazenamento.ts` valida cada título lido do `localStorage` e descarta os inválidos.
+- `CONTRIBUICOES.md` tem a seção da Entrega 4 com as contribuições de Arthur e Nicolas.
+- `npm run build`, `npm run lint` e `prettier --check .` passam.
+
+#### Pontos a corrigir
+
+- Adicionar `dist` ao `.gitignore` ou ao `.prettierignore`, para que `prettier --check .` não acuse a versão de produção.
