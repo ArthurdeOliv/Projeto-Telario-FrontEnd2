@@ -6,19 +6,23 @@ Avaliação do projeto da disciplina Programação Frontend II.
 **Integrantes:** Arthur de Oliveira e Nicolas Cardoso da Silva  
 **Repositório:** `fe2-2026-2-projeto-equipe-8`  
 **Projeto:** Telário  
-**Nota provisória:** 9,3
+**Nota final:** Arthur 8,4; Nicolas 8,4
 
-| etapa         | commit    | data       | entrega    | peso |      nota |
-| ------------- | --------- | ---------- | ---------- | ---: | --------: |
-| proposta      | `1faf1c9` | 14/10/2026 | 22/10/2026 |    — | corrigida |
-| entrega 1     | `589247d` | 25/10/2026 | 23/10/2026 |  7,5 |       9,0 |
-| recuperação 1 | `a9b50fd` | 01/11/2026 | 26/10/2026 |  7,5 |       9,0 |
-| entrega 2     | `3c9fc15` | 01/11/2026 | 01/11/2026 |  7,5 |       6,5 |
-| recuperação 2 | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       8,5 |
-| entrega 3     | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       4,7 |
-| recuperação 3 | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,5 |
-| entrega 4     | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,3 |
-| recuperação 4 | `10f8d51` | 25/11/2026 | 20/11/2026 |  7,5 |      10,0 |
+| etapa            | commit    | data       | entrega    | peso |      nota |
+| ---------------- | --------- | ---------- | ---------- | ---: | --------: |
+| proposta         | `1faf1c9` | 14/10/2026 | 22/10/2026 |    — | corrigida |
+| entrega 1        | `589247d` | 25/10/2026 | 23/10/2026 |  7,5 |         9 |
+| recuperação 1    | `a9b50fd` | 01/11/2026 | 26/10/2026 |  7,5 |         9 |
+| entrega 2        | `3c9fc15` | 01/11/2026 | 01/11/2026 |  7,5 |       6,5 |
+| recuperação 2    | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       8,5 |
+| entrega 3        | `2e261c0` | 08/11/2026 | 08/11/2026 |  7,5 |       4,7 |
+| recuperação 3    | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,5 |
+| entrega 4        | `cce54f8` | 15/11/2026 | 15/11/2026 |  7,5 |       9,3 |
+| recuperação 4    | `10f8d51` | 25/11/2026 | 20/11/2026 |  7,5 |        10 |
+| entrega final    | `b761d76` | 25/11/2026 | 25/11/2026 |   40 |         9 |
+| apresentação     | —         | 27/11/2026 | 27/11/2026 |   10 |        10 |
+| defesa — Arthur  | —         | 04/12/2026 | 04/12/2026 |   20 |         5 |
+| defesa — Nicolas | —         | 04/12/2026 | 04/12/2026 |   20 |         5 |
 
 ## Proposta
 
@@ -273,3 +277,71 @@ Os commits da etapa são de Arthur (7) e Nicolas (4).
 #### Pontos a corrigir
 
 - Adicionar `dist` ao `.gitignore` ou ao `.prettierignore`, para que `prettier --check .` não acuse a versão de produção.
+
+## Entrega final
+
+**Prazo da entrega:** 25/11/2026  
+**Data da entrega:** 25/11/2026  
+**Commit avaliado:** `b761d76`  
+**Nota:** 9
+
+A entrega final adicionou os testes, ajustes de responsividade e os créditos da TMDB. O commit `f89443b`, enviado em 26/11, após o prazo, não foi avaliado. `npm run build`, `npm run lint` e `prettier --check .` passam, mas 2 dos 5 testes falham.
+
+### Rubrica aplicada
+
+| critério                                                            | pontos possíveis | pontos obtidos |
+| ------------------------------------------------------------------- | ---------------: | -------------: |
+| funcionamento completo da aplicação e coerência com o tema aprovado |                3 |              3 |
+| atendimento aos requisitos técnicos do projeto                      |              2,5 |              2 |
+| atendimento às funcionalidades mínimas da modalidade escolhida      |                2 |              2 |
+| qualidade do código                                                 |                2 |            1,5 |
+| README completo e `CONTRIBUICOES.md`                                |              0,5 |            0,5 |
+| **Total**                                                           |           **10** |          **9** |
+
+### Requisitos da etapa
+
+- O catálogo lista filmes e séries populares, com busca e página de detalhes.
+- A lista pessoal permite adicionar títulos, alterar o status, avaliar e remover.
+- Os títulos salvos são validados ao serem lidos do `localStorage`, e o catálogo exibe carregamento e erro.
+- O README traz estrutura, tecnologias, funcionalidades e instruções para obter a chave da TMDB, instalar, executar, testar e gerar a versão de produção.
+
+A TMDB exige uma chave, que não é versionada; o README explica como obtê-la. Sem a chave, o catálogo exibe a mensagem de erro. As páginas foram conferidas em 320px e 1920px, sem rolagem horizontal.
+
+### Pontos a corrigir
+
+- **Testes (−0,3):** os dois testes de `Linha.test.ts` falham: eles esperam um `<p>` com o texto, mas `Linha` passou a envolver o texto em um link.
+- **API (−0,2):** `buscarDetalhes` não valida a resposta, e `ehTitulo` da listagem não confere `overview`, `poster_path` e as datas usadas pelos componentes.
+- **Qualidade do código (−0,5):**
+  - Em uma nova busca, `useCatalogo` não volta `carregando` para `true`, não limpa o `erro` anterior e não cancela a requisição em andamento.
+  - `armazenamento.ts` mantém `console.error` e `console.warn`.
+
+### Conferência das contribuições
+
+Os commits da etapa são de Arthur (6) e Nicolas (9, como `Ncs02`, `NicolasCardosodaSilva` e “Nícolas Cardoso da Silva”), compatíveis com a seção da entrega final de `CONTRIBUICOES.md`.
+
+## Apresentação
+
+- **Data:** 27/11/2026
+- **Nota:** 10
+
+## Defesa do projeto
+
+### Arthur
+
+  - **Pergunta 1:** Descreva o que você sabe sobre Testes em React e apresente um exemplo no seu projeto.
+  - **Resposta esperada:** Testes automatizados verificam que o código se comporta como esperado e avisam quando uma mudança quebra algo. Testes unitários verificam uma função ou componente isolado; testes de integração verificam partes trabalhando juntas; testes de ponta a ponta usam a aplicação no navegador. Com o Vitest, os testes são organizados em `describe` e `test`, seguem o padrão preparar, agir e verificar, e usam `expect` para comparar o resultado; `vi.fn()` cria funções simuladas para verificar chamadas. Para componentes, o resultado pode ser verificado pelo HTML gerado (`renderToStaticMarkup`, sem DOM nem interação) ou renderizando em um DOM simulado (jsdom), em que é possível clicar e digitar, de preferência com o Testing Library (`render`, `screen`, `fireEvent`). No projeto, `src/testes/Grade.test.ts` gera o HTML da `Grade` com `renderToStaticMarkup(createElement(Grade, { card: cards }))` e verifica que todos os cards recebidos aparecem (`<li>Matrix</li>`, `<li>Parasita</li>`) e que, sem cards, há o `<ul>` sem nenhum `<li>`. O script `test:1` do `package.json` roda só esse arquivo com o Vitest.
+  - **Nota:** 2
+
+  - **Pergunta 2:** O `CardTitulo` recebe `filme` ou `serie`, ambos opcionais. O que acontece se nenhum vier? Para que serve a prop `acao`, do tipo `ReactNode`?
+  - **Resposta esperada:** O componente calcula `item = filme ?? serie` e, se nenhum vier, retorna `null`, sem renderizar nada. `acao` é um espaço para o elemento que quem usa o card quiser colocar sobre o pôster, como o botão de adicionar no catálogo ou o de remover no perfil; como é `ReactNode`, aceita qualquer JSX, e o card não precisa saber que ação é essa.
+  - **Nota:** 8
+
+### Nicolas
+
+  - **Pergunta 1:** Descreva o que você sabe sobre Roteamento em React e apresente um exemplo no seu projeto.
+  - **Resposta esperada:** Em uma SPA, o servidor entrega uma única página, e o roteamento associa cada URL a um componente no próprio navegador, sem recarregar a página. Com o React Router, o `BrowserRouter` acompanha a URL, o `Routes` escolhe a `Route` correspondente e renderiza o seu `element`; a rota `*` atende os endereços que não correspondem a nenhuma outra. Parâmetros de rota (`:id`) são lidos com `useParams` e chegam como texto; `Link` e `NavLink` navegam quando o usuário clica, e o `NavLink` informa se está ativo; `useNavigate` navega por código. Cada tela ganha um endereço, que funciona com Voltar, recarregamento e links diretos. No projeto, `App.tsx` define a rota `index` (`Home`), `perfil` (`PerfilLocal`), `titulo/:tipo/:id` (`Avaliar`) e `*`, com a mensagem de página não encontrada. O `NavBar` usa `NavLink` com `className` em função de `isActive` para destacar Catálogo ou Perfil; o `CardTitulo` usa `Link` para `/titulo/${tipo}/${item.id}`; e `Avaliar` lê `tipo` e `id` com `useParams`, converte o `id` com `Number` e mostra “Título inválido” quando o tipo não é `movie` ou `tv` ou o id não é inteiro.
+  - **Nota:** 5
+
+  - **Pergunta 2:** Por que `useTitulos` lança um erro quando não há provider? O que o `useState(() => listarSalvos(...))` evita em relação a `useState(listarSalvos(...))`?
+  - **Resposta esperada:** Sem provider, `useContext` devolve o valor padrão (`undefined`), e o componente falharia mais adiante, com um erro confuso como “cannot read properties of undefined”. O erro explícito aponta logo a causa e, depois do `if`, o TypeScript sabe que o contexto existe. `useState(() => listarSalvos(...))` passa uma função, que o React executa só na primeira renderização; `useState(listarSalvos(...))` executaria a leitura e o `JSON.parse` do `localStorage` em toda renderização, descartando o resultado.
+  - **Nota:** 5
