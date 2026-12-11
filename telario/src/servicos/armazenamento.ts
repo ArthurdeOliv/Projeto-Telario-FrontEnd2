@@ -42,16 +42,12 @@ const listarSalvos = <T extends Titulo>(chave: Chave): T[] => {
   let dados: unknown;
   try {
     dados = JSON.parse(textoSalvo);
-  } catch (erro) {
-    console.error(`Dados inválidos no localStorage ("${chave}").`, erro);
+  } catch {
     localStorage.setItem(chave, "[]");
     return [];
   }
 
   if (!Array.isArray(dados)) {
-    console.error(
-      `Dados inválidos no localStorage ("${chave}"): esperado uma lista.`,
-    );
     localStorage.setItem(chave, "[]");
     return [];
   }
@@ -61,7 +57,6 @@ const listarSalvos = <T extends Titulo>(chave: Chave): T[] => {
   );
 
   if (titulosValidos.length !== dados.length) {
-    console.warn(`Itens inválidos removidos do localStorage ("${chave}").`);
     localStorage.setItem(chave, JSON.stringify(titulosValidos));
   }
 

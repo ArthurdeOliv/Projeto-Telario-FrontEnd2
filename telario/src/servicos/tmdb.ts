@@ -16,8 +16,18 @@ const ehTitulo = (item: unknown): item is Filme | Serie =>
   typeof item.id === "number" &&
   "vote_average" in item &&
   typeof item.vote_average === "number" &&
-  (("title" in item && typeof item.title === "string") ||
-    ("name" in item && typeof item.name === "string"));
+  "overview" in item &&
+  typeof item.overview === "string" &&
+  "poster_path" in item &&
+  typeof item.poster_path === "string" &&
+  (("title" in item &&
+    typeof item.title === "string" &&
+    "release_date" in item &&
+    typeof item.release_date === "string") ||
+    ("name" in item &&
+      typeof item.name === "string" &&
+      "first_air_date" in item &&
+      typeof item.first_air_date === "string"));
 
 const listarTitulos = <TipoDoTitulo extends Filme | Serie>(
   tipo: "movie" | "tv",
@@ -39,8 +49,12 @@ const listarTitulos = <TipoDoTitulo extends Filme | Serie>(
 type TipoTmdb = "movie" | "tv";
 
 const buscarDetalhes = (tipo: TipoTmdb, id: number) =>
-  api
-    .get<Filme | Serie>(`/${tipo}/${id}`)
-    .then((respostaDaApi) => respostaDaApi.data);
+  api.get<unknown>(`/${tipo}/${id}`).then((respostaDaApi) => {
+    if (!ehTitulo(respostaDaApi.data)) {
+      throw new Error("Resposta inválida da API do TMDB.");
+    }
+
+    return respostaDaApi.data;
+  });
 
 export { listarTitulos, buscarDetalhes, type TipoTmdb };

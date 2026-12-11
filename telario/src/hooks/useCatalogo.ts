@@ -9,16 +9,25 @@ const useCatalogo = (tituloBuscado: string) => {
   const [carregando, setCarregando] = useState(true);
 
   useEffect(() => {
+    let cancelado = false;
+
     const carregarTitulos = async () => {
+      setCarregando(true);
+      setErro("");
+
       try {
         const [filmesEncontrados, seriesEncontradas] = await Promise.all([
           listarTitulos<Filme>("movie", tituloBuscado),
           listarTitulos<Serie>("tv", tituloBuscado),
         ]);
 
+        if (cancelado) return;
+
         setFilmes(filmesEncontrados);
         setSeries(seriesEncontradas);
       } catch {
+        if (cancelado) return;
+
         setErro("Não foi possível carregar os títulos. Tente novamente.");
       }
 
@@ -26,6 +35,10 @@ const useCatalogo = (tituloBuscado: string) => {
     };
 
     carregarTitulos();
+
+    return () => {
+      cancelado = true;
+    };
   }, [tituloBuscado]);
 
   return { filmes, series, erro, carregando };

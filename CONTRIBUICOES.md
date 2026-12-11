@@ -250,6 +250,17 @@
 - Removendo imagens nao utilizadas
 - Alterando icone da pagina
 
+#### Commit de 10/12/2026
+- Corrigindo os testes do Linha, que quebraram quando o componente passou a usar link, e adicionando um teste para o caso com link
+- Melhorando a validação da API: agora confere também sinopse, pôster e datas
+- Fazendo o buscarDetalhes validar a resposta da API antes de usar os dados
+- Arrumando o useCatalogo: a cada nova busca ele volta a mostrar "carregando" e limpa o erro da busca anterior
+- Fazendo o useCatalogo ignorar respostas de buscas antigas, para não sobrescrever o resultado da busca mais nova
+- Tirando os console.error e console.warn do armazenamento
+- Criando o .prettierignore para o prettier não reclamar da pasta dist
+- Rodando o format no código
+- Arrumando o README: instruções de teste, funcionalidade repetida e acentos
+
 ### Nícolas Cardoso da Silva
 
 ### Commit de 21/11/2026

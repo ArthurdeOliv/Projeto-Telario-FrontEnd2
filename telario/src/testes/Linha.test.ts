@@ -22,7 +22,10 @@ describe("Componente Linha", () => {
   test("renderiza o texto como link quando a URL é informada", () => {
     expect(
       renderToStaticMarkup(
-        createElement(Linha, { texto: "Telefone", link: "https://example.com" }),
+        createElement(Linha, {
+          texto: "Telefone",
+          link: "https://example.com",
+        }),
       ),
     ).toBe(
       '<p class="m-1"><a class="text-decoration-none text-light" href="https://example.com" target="_blank"> Telefone</a></p>',
