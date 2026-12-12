@@ -6,9 +6,10 @@ interface Props {
   filme?: Filme;
   serie?: Serie;
   acao?: ReactNode;
+  horizontal?: boolean;
 }
 
-const CardTitulo = ({ filme, serie, acao }: Props) => {
+const CardTitulo = ({ filme, serie, acao, horizontal = false }: Props) => {
   const item = filme ?? serie;
   if (!item) return null;
 
@@ -16,7 +17,10 @@ const CardTitulo = ({ filme, serie, acao }: Props) => {
   const tipo = filme ? "movie" : "tv";
 
   return (
-    <li className="col p-2 d-flex flex-column h-100">
+    <li
+      className={`${horizontal ? "flex-shrink-0" : "col"} p-2 d-flex flex-column h-100`}
+      style={horizontal ? { flexBasis: "200px" } : undefined}
+    >
       <div className="w-100 h-100 rounded-3 overflow-hidden">
         <div className="poster position-relative">
           <Link to={`/titulo/${tipo}/${item.id}`} className="d-block">

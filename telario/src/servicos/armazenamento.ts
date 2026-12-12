@@ -52,23 +52,36 @@ const listarSalvos = <T extends Titulo>(chave: Chave): T[] => {
     return [];
   }
 
-  const titulosValidos = dados.filter((item): item is T =>
+  const dadosNormalizados = dados.map((item) =>
+    typeof item === "object" &&
+    item !== null &&
+    "status" in item &&
+    item.status === "Visto"
+      ? { ...item, status: "Assistido" }
+      : item,
+  );
+
+  const titulosValidos = dadosNormalizados.filter((item): item is T =>
     ehTitulo(item, chave),
   );
 
-  if (titulosValidos.length !== dados.length) {
+  if (
+    titulosValidos.length !== dados.length ||
+    JSON.stringify(dadosNormalizados) !== JSON.stringify(dados)
+  ) {
     localStorage.setItem(chave, JSON.stringify(titulosValidos));
   }
 
   return titulosValidos;
 };
 
-const salvarTitulo = (titulo: Titulo, chave: Chave) => {
+const salvarTitulo = (titulo: Titulo, chave: Chave): boolean => {
   const salvos = listarSalvos(chave);
 
-  if (salvos.some((salvo) => salvo.id === titulo.id)) return;
+  if (salvos.some((salvo) => salvo.id === titulo.id)) return false;
 
   localStorage.setItem(chave, JSON.stringify([...salvos, titulo]));
+  return true;
 };
 
 const removerTitulo = (titulo: Titulo, chave: Chave) => {

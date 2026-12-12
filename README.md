@@ -11,7 +11,7 @@
 - Aplicação web tradicional
 
 ## Descrição da aplicação
-- O Telário é uma biblioteca e catálogo pessoal de filmes e séries. No catálogo, é possível buscar títulos, adicioná-los à lista pessoal e removê-los. Ao selecionar um pôster, o usuário acessa os detalhes do título e pode avaliá-lo, dando uma nota de 1 a 10 e escolhendo entre os status "Quero assistir", "Assistindo" e "Visto".
+- O Telário é uma biblioteca e catálogo pessoal de filmes e séries. No catálogo, é possível buscar títulos, adicioná-los à lista pessoal e removê-los. Ao selecionar um pôster, o usuário acessa os detalhes do título e pode avaliá-lo, dando uma nota de 1 a 10 e escolhendo entre os status "Quero assistir", "Assistindo" e "Assistido".
 - A aplicação não possui login, cadastro ou back-end. A lista de filmes e séries, seus status e as avaliações são salvos no `localStorage` do navegador. Os dados permanecem após recarregar ou reabrir a página, mas ficam disponíveis apenas naquele navegador e dispositivo.
 
 ## API externa utilizada
@@ -184,7 +184,7 @@ direction TB
 - Utilização do localStorage para guardar os filmes e séries adicionados, mantendo os dados salvos no navegador
 - Navegação entre o catálogo e o perfil pela NavBar, assim como é possível acessar a página de avaliação clicando no pôster de qualquer filme ou série
 - Exibição do pôster, título e sinopse do filme ou série selecionado na página de avaliação
-- Possibilidade de avaliar cada título com uma nota de 1 a 10 e definir o status como "Quero assistir", "Assistindo" ou "Visto"
+- Possibilidade de avaliar cada título com uma nota de 1 a 10 e definir o status como "Quero assistir", "Assistindo" ou "Assistido"
 - Exibição no perfil dos títulos organizados em colunas de acordo com o status, junto com a nota dada pelo usuário
 - Atualização imediata das listas ao adicionar, remover ou avaliar um título, utilizando Context API para compartilhar o estado entre as telas
 - Utilização do localStorage também para guardar o status e a nota de cada título avaliado

@@ -4,8 +4,8 @@ import type { Filme, Serie } from "../modelo/tipos";
 interface TitulosContexto {
   filmes: Filme[];
   series: Serie[];
-  adicionarFilme: (filme: Filme) => void;
-  adicionarSerie: (serie: Serie) => void;
+  adicionarFilme: (filme: Filme) => boolean;
+  adicionarSerie: (serie: Serie) => boolean;
   removerTitulo: (titulo: Filme | Serie) => void;
   salvarAvaliacao: (titulo: Filme | Serie) => void;
 }

@@ -21,8 +21,8 @@ type Serie = {
   notaUsuario?: number;
 };
 
-type Status = "Quero assistir" | "Assistindo" | "Visto";
+type Status = "Quero assistir" | "Assistindo" | "Assistido";
 
-const listaStatus: Status[] = ["Quero assistir", "Assistindo", "Visto"];
+const listaStatus: Status[] = ["Quero assistir", "Assistindo", "Assistido"];
 
 export { listaStatus, type Filme, type Serie, type Status };

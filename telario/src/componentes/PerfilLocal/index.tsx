@@ -1,6 +1,6 @@
 import { listaStatus } from "../../modelo/tipos";
 import useTitulos from "../../hooks/useTitulos";
-import Coluna from "../Coluna";
+import Coluna from "../Seção";
 
 const PerfilLocal = () => {
   const { filmes, series } = useTitulos();
@@ -9,11 +9,10 @@ const PerfilLocal = () => {
     <main className="p-2 m-2">
       <h3>Perfil</h3>
 
-      <div className="row">
+      <div>
         {listaStatus.map((status) => (
           <Coluna
             key={status}
-            tamanho={4}
             titulo={status}
             filmes={filmes}
             series={series}

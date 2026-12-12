@@ -12,13 +12,21 @@ const TitulosProvider = ({ children }: { children: ReactNode }) => {
   const [series, setSeries] = useState(() => listarSalvos<Serie>("series"));
 
   const adicionarFilme = (filme: Filme) => {
-    salvarTitulo({ ...filme, status: "Quero assistir" }, "filmes");
+    const adicionado = salvarTitulo(
+      { ...filme, status: "Quero assistir" },
+      "filmes",
+    );
     setFilmes(listarSalvos<Filme>("filmes"));
+    return adicionado;
   };
 
   const adicionarSerie = (serie: Serie) => {
-    salvarTitulo({ ...serie, status: "Quero assistir" }, "series");
+    const adicionado = salvarTitulo(
+      { ...serie, status: "Quero assistir" },
+      "series",
+    );
     setSeries(listarSalvos<Serie>("series"));
+    return adicionado;
   };
 
   const remover = (titulo: Filme | Serie) => {
